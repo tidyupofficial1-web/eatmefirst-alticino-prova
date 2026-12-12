@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eatmefirst.alticino.it/sitemap.xml
