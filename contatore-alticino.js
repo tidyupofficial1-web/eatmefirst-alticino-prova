@@ -29,7 +29,8 @@
   ]);
   const match = location.pathname.match(/^\/(en|fr|de|es|pt|ja|ar)\//);
   const localPath = match ? location.pathname.slice(match[0].length - 1) : location.pathname;
-  const key = pages.get(localPath);
+  const video = localPath.match(/^\/video\/(?:v-([a-zA-Z0-9_-]{11})\.html)?$/);
+  const key = video ? 'video/' + (video[1] || 'index') : pages.get(localPath);
   const page = key && (match ? match[1] + '/' : '') + key;
   if (!page) return;
 
