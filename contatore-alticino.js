@@ -27,7 +27,10 @@
     ['/consumi.html', 'consumi'],
     ['/controllo-inventario.html', 'controllo-inventario']
   ]);
-  const page = pages.get(location.pathname);
+  const match = location.pathname.match(/^\/(en|fr|de|es|pt|ja|ar)\//);
+  const localPath = match ? location.pathname.slice(match[0].length - 1) : location.pathname;
+  const key = pages.get(localPath);
+  const page = key && (match ? match[1] + '/' : '') + key;
   if (!page) return;
 
   const script = document.createElement('script');

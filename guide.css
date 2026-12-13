@@ -9,5 +9,12 @@ nav,footer{font-size:1rem;font-weight:600;padding:1rem 0;border-bottom:1px solid
 footer{margin-top:2rem;border-top:1px solid #c9d9cc;border-bottom:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
 section{padding:1.25rem;background:#edf5ed;border-radius:.9rem;margin-top:1rem}
-section h2{margin:0 0 .6rem}ul{margin:0;padding-left:1.2rem}li+li{margin-top:.65rem}
+section h2{margin:0 0 .6rem}ul{margin:0;padding-inline-start:1.2rem}li+li{margin-top:.65rem}
 li::marker{color:#9e4a1a}
+
+.languages{display:flex;flex-wrap:wrap;gap:.45rem 1rem;align-items:center;font-size:.95rem;padding-top:0}
+.languages strong{background:#144633;color:white;padding:.16rem .6rem;border-radius:.5rem}
+.languages a{padding:.2rem 0}.back{display:inline-block;margin-top:1.2rem}
+:lang(ja),:lang(ar){line-height:1.85}
+:lang(ar) h1,:lang(ar) h2,:lang(ja) h1,:lang(ja) h2{line-height:1.45}
+:lang(ar) main{font-size:1.25rem}
