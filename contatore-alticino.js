@@ -5,6 +5,8 @@
       document.querySelector('script[data-goatcounter]')) return;
 
   const pages = new Map([
+    ['/teatro.html', 'teatro'],
+    ['/scena-prima.html', 'scena-prima'],
     ['/ortofirst.html', 'ortofirst'],
     ['/eatmefirst.html', 'eatmefirst'],
     ['/', 'home'],
