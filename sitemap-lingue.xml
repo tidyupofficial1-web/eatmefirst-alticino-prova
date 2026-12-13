@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://eatmefirst.alticino.it/sitemap-it.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://eatmefirst.alticino.it/sitemap-en.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://eatmefirst.alticino.it/sitemap-de.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://eatmefirst.alticino.it/sitemap-fr.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://eatmefirst.alticino.it/sitemap-es.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://eatmefirst.alticino.it/sitemap-pt.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://eatmefirst.alticino.it/sitemap-ja.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://eatmefirst.alticino.it/sitemap-ar.xml</loc>
+  </sitemap>
+</sitemapindex>
