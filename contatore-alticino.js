@@ -10,7 +10,22 @@
     ['/scadenze.html', 'scadenze'],
     ['/inventario.html', 'inventario'],
     ['/lista-spesa.html', 'lista-spesa'],
-    ['/dispensa-in-famiglia.html', 'dispensa-in-famiglia']
+    ['/dispensa-in-famiglia.html', 'dispensa-in-famiglia'],
+    ['/senza-codice.html', 'senza-codice'],
+    ['/codice-a-barre.html', 'codice-a-barre'],
+    ['/ubicazioni.html', 'ubicazioni'],
+    ['/congelatore.html', 'congelatore'],
+    ['/confezioni-aperte.html', 'confezioni-aperte'],
+    ['/date-diverse.html', 'date-diverse'],
+    ['/promemoria.html', 'promemoria'],
+    ['/evitare-doppioni.html', 'evitare-doppioni'],
+    ['/formati.html', 'formati'],
+    ['/menu-settimanale.html', 'menu-settimanale'],
+    ['/ingredienti.html', 'ingredienti'],
+    ['/spesa-online.html', 'spesa-online'],
+    ['/rientro-vacanze.html', 'rientro-vacanze'],
+    ['/consumi.html', 'consumi'],
+    ['/controllo-inventario.html', 'controllo-inventario']
   ]);
   const page = pages.get(location.pathname);
   if (!page) return;
