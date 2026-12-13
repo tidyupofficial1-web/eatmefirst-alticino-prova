@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://eatmefirst.alticino.it/</loc></url>
   <url><loc>https://eatmefirst.alticino.it/inventario.html</loc></url>
   <url><loc>https://eatmefirst.alticino.it/codice-a-barre.html</loc></url>
@@ -160,20 +160,20 @@
   <url><loc>https://eatmefirst.alticino.it/ar/menu-settimanale.html</loc></url>
   <url><loc>https://eatmefirst.alticino.it/ar/ingredienti.html</loc></url>
   <url><loc>https://eatmefirst.alticino.it/ar/consumi.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/eatmefirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ortofirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/en/eatmefirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/en/ortofirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/fr/eatmefirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/fr/ortofirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/de/eatmefirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/de/ortofirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/es/eatmefirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/es/ortofirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/pt/eatmefirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/pt/ortofirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/eatmefirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/ortofirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ar/eatmefirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ar/ortofirst.html</loc></url>
+  <url><loc>https://eatmefirst.alticino.it/eatmefirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/fridge.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/ortofirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/garden.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/en/eatmefirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/fridge.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/en/ortofirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/garden.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/fr/eatmefirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/fridge.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/fr/ortofirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/garden.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/de/eatmefirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/fridge.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/de/ortofirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/garden.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/es/eatmefirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/fridge.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/es/ortofirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/garden.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/pt/eatmefirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/fridge.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/pt/ortofirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/garden.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/ja/eatmefirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/fridge.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/ja/ortofirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/garden.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/ar/eatmefirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/fridge.webp</image:loc></image:image></url>
+  <url><loc>https://eatmefirst.alticino.it/ar/ortofirst.html</loc><image:image><image:loc>https://eatmefirst.alticino.it/garden.webp</image:loc></image:image></url>
 </urlset>
