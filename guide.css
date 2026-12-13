@@ -18,3 +18,16 @@ li::marker{color:#9e4a1a}
 :lang(ja),:lang(ar){line-height:1.85}
 :lang(ar) h1,:lang(ar) h2,:lang(ja) h1,:lang(ja) h2{line-height:1.45}
 :lang(ar) main{font-size:1.25rem}
+/* Free tools */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem}
+.tools a{flex:1 1 16rem;background:#edf5ed;padding:.9rem 1rem;border-radius:.75rem;font-weight:650}
+.tool{overflow-wrap:anywhere}
+.tool .brand{font-weight:750;color:#8f4316;margin:1.6rem 0 0}
+.tool h1{margin-top:.25em}
+.tool figure{position:relative;margin:1.5rem 0}
+.tool img{width:100%;height:auto;display:block;border-radius:1rem}
+.tool figcaption{position:absolute;inset-block-start:1rem;inset-inline-end:1rem;background:#ffdd85;color:#213b2d;padding:.25rem .9rem;border-radius:2rem;font-weight:800;text-transform:uppercase}
+.tool .action{display:inline-block;background:#14513b;color:white;padding:.8rem 1.3rem;border-radius:.7rem;text-decoration:none;font-weight:700}
+.tool .action:hover,.tool .action:focus{background:#863e18;text-decoration:underline}
+.tool section{margin-bottom:1.4rem}
+.tool section p{margin-bottom:0}
