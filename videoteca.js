@@ -15,41 +15,60 @@
     clearTimeout(pending);
     for (const d of panels) if (d !== current) d.open = false;
   }
+  function position(panel) {
+    const bubble = panel.querySelector('.bubble');
+    const trigger = panel.querySelector('summary').getBoundingClientRect();
+    const rect = box.getBoundingClientRect();
+    if (panel.classList.contains('inline') && innerWidth <= 780) {
+      bubble.style.maxHeight = '';
+      return;
+    }
+    const above = trigger.top > innerHeight - trigger.bottom;
+    bubble.style.top = above ? 'auto' : trigger.bottom - rect.top + 'px';
+    bubble.style.bottom = above ? rect.bottom - trigger.top + 'px' : 'auto';
+    bubble.style.maxHeight = Math.max(130,(above ? trigger.top : innerHeight - trigger.bottom) - 8) + 'px';
+  }
   for (const panel of panels) {
     const trigger = panel.querySelector('summary');
-    const bubble = panel.querySelector('.bubble');
-    const dismiss = () => { panel.open = false; trigger.focus({preventScroll:true}); };
-    panel.querySelector('button').onclick = dismiss;
+    let leave;
+    panel.querySelector('button').onclick = () => {
+      panel.open = false;
+      trigger.focus({preventScroll:true});
+    };
     trigger.addEventListener('pointerenter', event => {
-      if (event.pointerType !== 'mouse' || !matchMedia('(hover:hover) and (min-width:781px)').matches) return;
+      if (event.pointerType !== 'mouse' || panel.open) return;
       clearTimeout(pending);
       pending = setTimeout(() => {
-        if (box.contains(document.activeElement) && !panel.contains(document.activeElement)) return;
+        if (!trigger.matches(':hover')) return;
         closeOthers(panel);
-        panel.open = true;
+        panel.classList.remove('inline');
         panel.dataset.hover = '1';
-      }, 240);
+        panel.open = true;
+        position(panel);
+      }, 150);
     });
+    panel.addEventListener('pointerenter', () => clearTimeout(leave));
     panel.addEventListener('pointerleave', () => {
       clearTimeout(pending);
-      if (panel.dataset.hover && !panel.contains(document.activeElement)) panel.open = false;
+      leave = setTimeout(() => {
+        if (panel.dataset.hover && !panel.querySelector('.bubble').contains(document.activeElement)) panel.open = false;
+      }, 180);
     });
     trigger.onclick = e => {
       closeOthers(panel);
       if (panel.open && panel.dataset.hover) e.preventDefault();
+      if (!panel.open) panel.classList.toggle('inline', e.pointerType !== 'mouse');
       delete panel.dataset.hover;
     };
     panel.ontoggle = () => {
       if (!panel.open) { delete panel.dataset.hover; return; }
       closeOthers(panel);
-      const rect = box.getBoundingClientRect();
-      bubble.style.top = rect.bottom + Math.min(460, innerHeight * .8) > innerHeight && rect.top > 320 ? 'auto' : '100%';
-      bubble.style.bottom = bubble.style.top === 'auto' ? '100%' : 'auto';
-      if (innerWidth > 780) bubble.style.maxHeight = Math.max(180, (bubble.style.top === 'auto' ? rect.top : innerHeight - rect.bottom) - 12) + 'px';
-      else { bubble.style.maxHeight = ''; panel.scrollIntoView({block:'nearest'}); }
+      position(panel);
+      if (panel.classList.contains('inline')) panel.scrollIntoView({block:'nearest'});
     };
     panel.onfocusout = e => { if (e.relatedTarget && !panel.contains(e.relatedTarget)) panel.open = false; };
   }
+  window.addEventListener('resize', () => {for (const panel of panels) if (panel.open) position(panel);});
   document.addEventListener('click', e => {if (!box.contains(e.target)) closeOthers();});
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
@@ -58,5 +77,4 @@
       current?.querySelector('summary').focus();
     }
   });
-  window.addEventListener('resize', () => {if (innerWidth <= 780) for (const b of box.querySelectorAll('.bubble')) b.style.maxHeight = '';});
 })();
