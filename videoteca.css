@@ -63,3 +63,17 @@ section{scroll-margin:20px}footer{margin-top:32px;padding:16px 0;border-top:1px 
 @media(max-width:540px){.hero{grid-template-columns:1fr}.hero img{position:static;max-width:100%;height:150px;grid-row:1}.hero strong{font-size:1.65rem;margin:4px 0 12px}.nav a,.step a{padding:8px 12px;font-size:.84rem}.tile{font-size:.91rem}summary{padding:11px}summary span{font-size:.85rem}.cover i{font-size:.7rem;top:4px;bottom:auto}.top{font-size:.84rem}.shelf{gap:4px}.say img{width:34px;height:34px}.list{gap:14px 10px}.langs{font-size:.8rem}.bubble{padding:10px}}
 @media(max-width:370px){.apps{grid-template-columns:1fr}.playlist .tile{grid-template-columns:40% 1fr}}
 [hidden]{display:none!important}.cover.theatre{max-width:480px}mark{background:#ffdf91;color:#123b31;padding:.1em .45em;border-radius:4px}summary span span{display:inline}
+.directory{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}
+.collection{display:flex;align-items:center;gap:12px;font-weight:750;text-decoration:none;background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;padding-inline-end:14px;min-height:84px}
+.collection img{width:32%;height:90px;object-fit:cover;align-self:stretch;background:var(--mint)}
+.collection small{display:block;font-weight:450;line-height:1.25;margin-top:3px}
+.collection b,.pages b{margin-inline-start:auto;border-radius:20px;background:var(--mint);padding:4px 10px;font-size:.88rem}
+#eva,.collection:hover,.collection:focus-visible,.pages b{background:var(--ink);color:white}
+#eva b,.collection:hover b,.collection:focus-visible b{background:var(--gold);color:var(--ink)}
+#social h2{font:650 1.1rem system-ui;margin-top:18px}
+#social .collection{min-height:52px}
+#social img{height:56px;width:78px}
+.pages{justify-content:center;margin:20px auto}
+.pages b{margin:0;padding:10px 16px}
+#apps{border-top:1px solid var(--line);margin-top:24px}
+@media(max-width:620px){.directory{gap:7px}.collection{min-height:60px}.collection img{height:64px;width:26%}#social .directory{grid-template-columns:1fr 1fr}#social .collection{padding:10px;gap:4px;font-size:.92rem}#social img{display:none}}
