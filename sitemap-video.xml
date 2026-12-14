@@ -23,50 +23,6 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/video/v-1bnGpr3Zpkw.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/1bnGpr3Zpkw/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>La prima cosa che volevamo sapere · Puntata 3 | Come è nato EatMeFirst</video:title>
-      <video:description>Eva parte da due confezioni uguali con date diverse per raccontare come ricordare cosa conviene usare prima.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/1bnGpr3Zpkw</video:player_loc>
-      <video:duration>76</video:duration>
-      <video:publication_date>2026-12-11T10:00:03-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/video/v-51ALy4TJj_4.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/51ALy4TJj_4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Come è nato EatMeFirst · Eva racconta</video:title>
-      <video:description>Ciao, sono Eva! Io e Max ritrovavamo spesso del cibo scaduto in fondo al frigo o in un armadietto. È così che è nata EatMeFirst.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/51ALy4TJj_4</video:player_loc>
-      <video:duration>46</video:duration>
-      <video:publication_date>2026-12-08T22:40:03-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/video/v-0NIfbY3Ak7M.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/0NIfbY3Ak7M/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Tutto è cominciato durante una pausa caffè · Puntata 2 | Come è nato EatMeFirst</video:title>
-      <video:description>Una pausa caffè con Leo e un racconto sulla spesa rimasta in frigo diventano l’inizio di EatMeFirst.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/0NIfbY3Ak7M</video:player_loc>
-      <video:duration>74</video:duration>
-      <video:publication_date>2026-12-08T10:00:01-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/video/v-qXmbRsYmTyk.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/qXmbRsYmTyk/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>La spesa rimasta in frigo · Puntata 1 | Come è nato EatMeFirst</video:title>
-      <video:description>Eva racconta come la spesa dimenticata in frigo abbia dato a lei e Max l’idea di EatMeFirst.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/qXmbRsYmTyk</video:player_loc>
-      <video:duration>59</video:duration>
-      <video:publication_date>2026-12-07T02:33:12-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://eatmefirst.alticino.it/video/v-Q6EYOhW-2WI.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Q6EYOhW-2WI/hqdefault.jpg</video:thumbnail_loc>
@@ -166,39 +122,6 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/video/v-9vVwc-Vqi98.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/9vVwc-Vqi98/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 7 · Impara giocando con Max, Eva e Leo | EatMeFirst</video:title>
-      <video:description>Max, Eva e Leo ti guidano nella prima prova del gioco con una dispensa di esempio.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/9vVwc-Vqi98</video:player_loc>
-      <video:duration>219</video:duration>
-      <video:publication_date>2026-11-23T00:14:06-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/video/v-EQFrepPDQsw.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/EQFrepPDQsw/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 6 · Le statistiche con Leo | EatMeFirst</video:title>
-      <video:description>Leo usa dati dimostrativi per spiegare come leggere le statistiche di EatMeFirst e capire meglio i consumi di casa.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/EQFrepPDQsw</video:player_loc>
-      <video:duration>189</video:duration>
-      <video:publication_date>2026-11-22T11:25:58-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/video/v-45lBEQWwXcQ.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/45lBEQWwXcQ/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 5 · Le ultime 15 operazioni con Max | EatMeFirst</video:title>
-      <video:description>Max mostra come ritrovare uno scarico sbagliato tra le ultime 15 operazioni e correggerlo.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/45lBEQWwXcQ</video:player_loc>
-      <video:duration>283</video:duration>
-      <video:publication_date>2026-11-22T11:24:43-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://eatmefirst.alticino.it/video/v-SJusOO-EBZo.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/SJusOO-EBZo/hqdefault.jpg</video:thumbnail_loc>
@@ -210,25 +133,47 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/video/v-FFT48Fdjqjc.html</loc>
+    <loc>https://eatmefirst.alticino.it/video/v-51ALy4TJj_4.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/FFT48Fdjqjc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>EatMeFirst · Organizza dispensa, frigorifero e congelatore anche senza codice a barre</video:title>
-      <video:description>Organizza dispensa, frigorifero e congelatore anche senza codice a barre.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/FFT48Fdjqjc</video:player_loc>
-      <video:duration>283</video:duration>
-      <video:publication_date>2026-11-21T23:36:50-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/51ALy4TJj_4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Come è nato EatMeFirst · Eva racconta</video:title>
+      <video:description>Ciao, sono Eva! Io e Max ritrovavamo spesso del cibo scaduto in fondo al frigo o in un armadietto. È così che è nata EatMeFirst.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/51ALy4TJj_4</video:player_loc>
+      <video:duration>46</video:duration>
+      <video:publication_date>2026-12-08T22:40:03-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/video/v-De3TGcjF_3Q.html</loc>
+    <loc>https://eatmefirst.alticino.it/video/v-qXmbRsYmTyk.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/De3TGcjF_3Q/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 4 · La lista della spesa con Eva e Max | EatMeFirst</video:title>
-      <video:description>Eva e Max preparano la lista della spesa e spuntano i prodotti già presi.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/De3TGcjF_3Q</video:player_loc>
-      <video:duration>368</video:duration>
-      <video:publication_date>2026-11-21T06:33:52-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/qXmbRsYmTyk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>La spesa rimasta in frigo · Puntata 1 | Come è nato EatMeFirst</video:title>
+      <video:description>Eva racconta come la spesa dimenticata in frigo abbia dato a lei e Max l’idea di EatMeFirst.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/qXmbRsYmTyk</video:player_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2026-12-07T02:33:12-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/video/v-0NIfbY3Ak7M.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/0NIfbY3Ak7M/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Tutto è cominciato durante una pausa caffè · Puntata 2 | Come è nato EatMeFirst</video:title>
+      <video:description>Una pausa caffè con Leo e un racconto sulla spesa rimasta in frigo diventano l’inizio di EatMeFirst.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/0NIfbY3Ak7M</video:player_loc>
+      <video:duration>74</video:duration>
+      <video:publication_date>2026-12-08T10:00:01-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/video/v-1bnGpr3Zpkw.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/1bnGpr3Zpkw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>La prima cosa che volevamo sapere · Puntata 3 | Come è nato EatMeFirst</video:title>
+      <video:description>Eva parte da due confezioni uguali con date diverse per raccontare come ricordare cosa conviene usare prima.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/1bnGpr3Zpkw</video:player_loc>
+      <video:duration>76</video:duration>
+      <video:publication_date>2026-12-11T10:00:03-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -243,6 +188,17 @@
     </video:video>
   </url>
   <url>
+    <loc>https://eatmefirst.alticino.it/video/v-zia6XFluIB4.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zia6XFluIB4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 2 · Lo Scarico con Leo | Consumi e spostamenti in EatMeFirst</video:title>
+      <video:description>Come aggiorni la dispensa quando finisci un prodotto, ne usi solo una parte o lo sposti in frigo? Leo lo mostra passo passo in EatMeFirst.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/zia6XFluIB4</video:player_loc>
+      <video:duration>199</video:duration>
+      <video:publication_date>2026-11-20T10:48:42-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://eatmefirst.alticino.it/video/v-2HNz4Ag1FIY.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/2HNz4Ag1FIY/hqdefault.jpg</video:thumbnail_loc>
@@ -254,14 +210,58 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/video/v-zia6XFluIB4.html</loc>
+    <loc>https://eatmefirst.alticino.it/video/v-De3TGcjF_3Q.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/zia6XFluIB4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 2 · Lo Scarico con Leo | Consumi e spostamenti in EatMeFirst</video:title>
-      <video:description>Come aggiorni la dispensa quando finisci un prodotto, ne usi solo una parte o lo sposti in frigo? Leo lo mostra passo passo in EatMeFirst.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/zia6XFluIB4</video:player_loc>
-      <video:duration>199</video:duration>
-      <video:publication_date>2026-11-20T10:48:42-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/De3TGcjF_3Q/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 4 · La lista della spesa con Eva e Max | EatMeFirst</video:title>
+      <video:description>Eva e Max preparano la lista della spesa e spuntano i prodotti già presi.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/De3TGcjF_3Q</video:player_loc>
+      <video:duration>368</video:duration>
+      <video:publication_date>2026-11-21T06:33:52-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/video/v-45lBEQWwXcQ.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/45lBEQWwXcQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 5 · Le ultime 15 operazioni con Max | EatMeFirst</video:title>
+      <video:description>Max mostra come ritrovare uno scarico sbagliato tra le ultime 15 operazioni e correggerlo.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/45lBEQWwXcQ</video:player_loc>
+      <video:duration>283</video:duration>
+      <video:publication_date>2026-11-22T11:24:43-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/video/v-EQFrepPDQsw.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/EQFrepPDQsw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 6 · Le statistiche con Leo | EatMeFirst</video:title>
+      <video:description>Leo usa dati dimostrativi per spiegare come leggere le statistiche di EatMeFirst e capire meglio i consumi di casa.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/EQFrepPDQsw</video:player_loc>
+      <video:duration>189</video:duration>
+      <video:publication_date>2026-11-22T11:25:58-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/video/v-9vVwc-Vqi98.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9vVwc-Vqi98/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 7 · Impara giocando con Max, Eva e Leo | EatMeFirst</video:title>
+      <video:description>Max, Eva e Leo ti guidano nella prima prova del gioco con una dispensa di esempio.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/9vVwc-Vqi98</video:player_loc>
+      <video:duration>219</video:duration>
+      <video:publication_date>2026-11-23T00:14:06-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/video/v-FFT48Fdjqjc.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/FFT48Fdjqjc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>EatMeFirst · Organizza dispensa, frigorifero e congelatore anche senza codice a barre</video:title>
+      <video:description>Organizza dispensa, frigorifero e congelatore anche senza codice a barre.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/FFT48Fdjqjc</video:player_loc>
+      <video:duration>283</video:duration>
+      <video:publication_date>2026-11-21T23:36:50-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -276,17 +276,6 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-EMkDISFIE7Y.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/EMkDISFIE7Y/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>The first thing we wanted to know · Episode 3 | How EatMeFirst began</video:title>
-      <video:description>Eva explains a simple way to remember which food to use first.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/EMkDISFIE7Y</video:player_loc>
-      <video:duration>52</video:duration>
-      <video:publication_date>2026-12-11T10:00:35-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://eatmefirst.alticino.it/en/video/v-gSnDXKuosVw.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/gSnDXKuosVw/hqdefault.jpg</video:thumbnail_loc>
@@ -295,17 +284,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/gSnDXKuosVw</video:player_loc>
       <video:duration>39</video:duration>
       <video:publication_date>2026-12-10T10:30:26-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-2XHzUvZFuNM.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/2XHzUvZFuNM/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>It all started over a coffee break · Episode 2 | How EatMeFirst began</video:title>
-      <video:description>Over coffee, Eva tells Leo about the groceries left in the fridge. Their conversation sparks the idea for EatMeFirst.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/2XHzUvZFuNM</video:player_loc>
-      <video:duration>52</video:duration>
-      <video:publication_date>2026-12-08T18:22:52-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -320,6 +298,28 @@
     </video:video>
   </url>
   <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-2XHzUvZFuNM.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/2XHzUvZFuNM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>It all started over a coffee break · Episode 2 | How EatMeFirst began</video:title>
+      <video:description>Over coffee, Eva tells Leo about the groceries left in the fridge. Their conversation sparks the idea for EatMeFirst.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/2XHzUvZFuNM</video:player_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-12-08T18:22:52-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-EMkDISFIE7Y.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/EMkDISFIE7Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The first thing we wanted to know · Episode 3 | How EatMeFirst began</video:title>
+      <video:description>Eva explains a simple way to remember which food to use first.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/EMkDISFIE7Y</video:player_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-12-11T10:00:35-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://eatmefirst.alticino.it/en/video/v-Y25F6WJdbh4.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Y25F6WJdbh4/hqdefault.jpg</video:thumbnail_loc>
@@ -331,25 +331,58 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-_AkMbKwfl5w.html</loc>
+    <loc>https://eatmefirst.alticino.it/en/video/v-6pgpZAA5Vnw.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/_AkMbKwfl5w/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episode 8 · Utilities with Leo | EatMeFirst</video:title>
-      <video:description>Leo shows how to export a pantry copy from your phone and import it on a computer, check for updates and choose between the two reset options.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/_AkMbKwfl5w</video:player_loc>
-      <video:duration>242</video:duration>
-      <video:publication_date>2026-11-23T18:38:58-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/6pgpZAA5Vnw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Has America discovered EatMeFirst yet? ⛵</video:title>
+      <video:description>Columbus crossed the Atlantic. Has America discovered EatMeFirst yet? Organize your pantry, expiration dates and shopping list in your browser.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/6pgpZAA5Vnw</video:player_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-22T10:31:58-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-_h-BudlXS9Q.html</loc>
+    <loc>https://eatmefirst.alticino.it/en/video/v-Xq6VljSoOBI.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/_h-BudlXS9Q/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episode 7 · Learn by Playing with Max, Eva and Leo | EatMeFirst</video:title>
-      <video:description>Join Max, Eva and Leo for a first round of the game using a sample pantry.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/_h-BudlXS9Q</video:player_loc>
-      <video:duration>206</video:duration>
-      <video:publication_date>2026-11-22T23:35:10-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Xq6VljSoOBI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episode 1 · Your first pantry entry with Max | EatMeFirst</video:title>
+      <video:description>Max shows you how to scan a barcode, add fresh produce by hand, check product dates and back up your pantry. More EatMeFirst tutorials are on the way.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Xq6VljSoOBI</video:player_loc>
+      <video:duration>568</video:duration>
+      <video:publication_date>2026-11-21T00:50:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-Wv6ehx2UmMg.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Wv6ehx2UmMg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episode 2 · Pantry Use with Leo | EatMeFirst</video:title>
+      <video:description>Leo shows how to remove a used item, record partial use and move stock between storage locations. We’ll use chickpeas, milk, salami and water bottles.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Wv6ehx2UmMg</video:player_loc>
+      <video:duration>161</video:duration>
+      <video:publication_date>2026-11-20T11:05:10-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-Vw92qQ6jaoI.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Vw92qQ6jaoI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episode 3 · Inventory with Max | EatMeFirst</video:title>
+      <video:description>Max shows how to find an item in your inventory and check its date and storage location.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Vw92qQ6jaoI</video:player_loc>
+      <video:duration>176</video:duration>
+      <video:publication_date>2026-11-20T12:46:18-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-xrtUjHutIuQ.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/xrtUjHutIuQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episode 4 · Grocery Shopping with Eva and Max | EatMeFirst</video:title>
+      <video:description>Eva and Max make a shopping list and tick off items as they put them in the cart.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/xrtUjHutIuQ</video:player_loc>
+      <video:duration>368</video:duration>
+      <video:publication_date>2026-11-21T06:35:12-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -375,14 +408,25 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-6pgpZAA5Vnw.html</loc>
+    <loc>https://eatmefirst.alticino.it/en/video/v-_h-BudlXS9Q.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/6pgpZAA5Vnw/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Has America discovered EatMeFirst yet? ⛵</video:title>
-      <video:description>Columbus crossed the Atlantic. Has America discovered EatMeFirst yet? Organize your pantry, expiration dates and shopping list in your browser.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/6pgpZAA5Vnw</video:player_loc>
-      <video:duration>15</video:duration>
-      <video:publication_date>2026-11-22T10:31:58-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/_h-BudlXS9Q/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episode 7 · Learn by Playing with Max, Eva and Leo | EatMeFirst</video:title>
+      <video:description>Join Max, Eva and Leo for a first round of the game using a sample pantry.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/_h-BudlXS9Q</video:player_loc>
+      <video:duration>206</video:duration>
+      <video:publication_date>2026-11-22T23:35:10-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-_AkMbKwfl5w.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/_AkMbKwfl5w/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episode 8 · Utilities with Leo | EatMeFirst</video:title>
+      <video:description>Leo shows how to export a pantry copy from your phone and import it on a computer, check for updates and choose between the two reset options.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/_AkMbKwfl5w</video:player_loc>
+      <video:duration>242</video:duration>
+      <video:publication_date>2026-11-23T18:38:58-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -394,50 +438,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/J8srD8yyT7E</video:player_loc>
       <video:duration>286</video:duration>
       <video:publication_date>2026-11-21T23:38:34-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-xrtUjHutIuQ.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/xrtUjHutIuQ/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episode 4 · Grocery Shopping with Eva and Max | EatMeFirst</video:title>
-      <video:description>Eva and Max make a shopping list and tick off items as they put them in the cart.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/xrtUjHutIuQ</video:player_loc>
-      <video:duration>368</video:duration>
-      <video:publication_date>2026-11-21T06:35:12-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-Xq6VljSoOBI.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Xq6VljSoOBI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episode 1 · Your first pantry entry with Max | EatMeFirst</video:title>
-      <video:description>Max shows you how to scan a barcode, add fresh produce by hand, check product dates and back up your pantry. More EatMeFirst tutorials are on the way.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Xq6VljSoOBI</video:player_loc>
-      <video:duration>568</video:duration>
-      <video:publication_date>2026-11-21T00:50:00-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-Vw92qQ6jaoI.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Vw92qQ6jaoI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episode 3 · Inventory with Max | EatMeFirst</video:title>
-      <video:description>Max shows how to find an item in your inventory and check its date and storage location.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Vw92qQ6jaoI</video:player_loc>
-      <video:duration>176</video:duration>
-      <video:publication_date>2026-11-20T12:46:18-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-Wv6ehx2UmMg.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Wv6ehx2UmMg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episode 2 · Pantry Use with Leo | EatMeFirst</video:title>
-      <video:description>Leo shows how to remove a used item, record partial use and move stock between storage locations. We’ll use chickpeas, milk, salami and water bottles.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Wv6ehx2UmMg</video:player_loc>
-      <video:duration>161</video:duration>
-      <video:publication_date>2026-11-20T11:05:10-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -463,14 +463,14 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/fr/video/v-HXvkCEhB8Wc.html</loc>
+    <loc>https://eatmefirst.alticino.it/fr/video/v-89wY3kLVoig.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/HXvkCEhB8Wc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>La première chose qu’on voulait savoir · Épisode 3 | La naissance d’EatMeFirst</video:title>
-      <video:description>Eva explique une astuce pour savoir quels produits utiliser en premier.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/HXvkCEhB8Wc</video:player_loc>
-      <video:duration>56</video:duration>
-      <video:publication_date>2026-12-11T10:00:31-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/89wY3kLVoig/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Les courses oubliées au frigo · Épisode 1 | La naissance d’EatMeFirst</video:title>
+      <video:description>Eva raconte comment des courses oubliées au réfrigérateur ont donné naissance à l’idée d’EatMeFirst.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/89wY3kLVoig</video:player_loc>
+      <video:duration>46</video:duration>
+      <video:publication_date>2026-12-07T02:49:19-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -485,14 +485,14 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/fr/video/v-89wY3kLVoig.html</loc>
+    <loc>https://eatmefirst.alticino.it/fr/video/v-HXvkCEhB8Wc.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/89wY3kLVoig/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Les courses oubliées au frigo · Épisode 1 | La naissance d’EatMeFirst</video:title>
-      <video:description>Eva raconte comment des courses oubliées au réfrigérateur ont donné naissance à l’idée d’EatMeFirst.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/89wY3kLVoig</video:player_loc>
-      <video:duration>46</video:duration>
-      <video:publication_date>2026-12-07T02:49:19-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/HXvkCEhB8Wc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>La première chose qu’on voulait savoir · Épisode 3 | La naissance d’EatMeFirst</video:title>
+      <video:description>Eva explique une astuce pour savoir quels produits utiliser en premier.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/HXvkCEhB8Wc</video:player_loc>
+      <video:duration>56</video:duration>
+      <video:publication_date>2026-12-11T10:00:31-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -518,25 +518,58 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/fr/video/v-nLr4uHm4RNc.html</loc>
+    <loc>https://eatmefirst.alticino.it/fr/video/v-a_ErOQdYhT4.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/nLr4uHm4RNc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Épisode 8 · Les utilitaires avec Leo | EatMeFirst</video:title>
-      <video:description>Leo montre comment exporter une copie de vos provisions et l’importer sur un autre appareil.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/nLr4uHm4RNc</video:player_loc>
-      <video:duration>242</video:duration>
-      <video:publication_date>2026-11-23T18:39:25-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/a_ErOQdYhT4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cendrillon et la citrouille sans code-barres 🎃</video:title>
+      <video:description>Pas de code-barres ? Ajoutez votre citrouille à la main avec EatMeFirst. Gratuit pour toujours, sans inscription ni installation.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/a_ErOQdYhT4</video:player_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-22T10:32:59-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/fr/video/v-_bcMxL4Oh4U.html</loc>
+    <loc>https://eatmefirst.alticino.it/fr/video/v-OlW-iNGogGw.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/_bcMxL4Oh4U/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Épisode 7 · Apprendre en jouant avec Max, Eva et Leo | EatMeFirst</video:title>
-      <video:description>Max, Eva et Leo vous accompagnent dans un premier jeu avec un placard virtuel.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/_bcMxL4Oh4U</video:player_loc>
-      <video:duration>214</video:duration>
-      <video:publication_date>2026-11-22T23:33:37-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OlW-iNGogGw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Épisode 1 · Ajouter ses premiers produits avec Max | EatMeFirst</video:title>
+      <video:description>Max montre comment scanner un code-barres, ajouter des produits frais à la main, suivre les dates et sauvegarder ses provisions.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/OlW-iNGogGw</video:player_loc>
+      <video:duration>567</video:duration>
+      <video:publication_date>2026-11-21T00:51:35-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/fr/video/v-p9OiTyL-CC0.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/p9OiTyL-CC0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Épisode 2 · Sorties et consommation avec Leo | EatMeFirst</video:title>
+      <video:description>Leo montre comment retirer un produit, enregistrer une consommation partielle et déplacer un article.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/p9OiTyL-CC0</video:player_loc>
+      <video:duration>177</video:duration>
+      <video:publication_date>2026-11-20T11:06:55-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/fr/video/v-H71un24KeSs.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/H71un24KeSs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Épisode 3 · L’inventaire avec Max | EatMeFirst</video:title>
+      <video:description>Max vous montre comment retrouver un produit et vérifier sa date dans l’inventaire.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/H71un24KeSs</video:player_loc>
+      <video:duration>194</video:duration>
+      <video:publication_date>2026-11-20T12:37:40-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/fr/video/v-QHXi36LUW0g.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/QHXi36LUW0g/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Épisode 4 · Les courses avec Eva et Max | EatMeFirst</video:title>
+      <video:description>Eva et Max préparent la liste de courses et cochent les produits déjà dans le panier.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/QHXi36LUW0g</video:player_loc>
+      <video:duration>368</video:duration>
+      <video:publication_date>2026-11-21T06:39:33-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -562,14 +595,25 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/fr/video/v-a_ErOQdYhT4.html</loc>
+    <loc>https://eatmefirst.alticino.it/fr/video/v-_bcMxL4Oh4U.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/a_ErOQdYhT4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Cendrillon et la citrouille sans code-barres 🎃</video:title>
-      <video:description>Pas de code-barres ? Ajoutez votre citrouille à la main avec EatMeFirst. Gratuit pour toujours, sans inscription ni installation.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/a_ErOQdYhT4</video:player_loc>
-      <video:duration>15</video:duration>
-      <video:publication_date>2026-11-22T10:32:59-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/_bcMxL4Oh4U/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Épisode 7 · Apprendre en jouant avec Max, Eva et Leo | EatMeFirst</video:title>
+      <video:description>Max, Eva et Leo vous accompagnent dans un premier jeu avec un placard virtuel.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/_bcMxL4Oh4U</video:player_loc>
+      <video:duration>214</video:duration>
+      <video:publication_date>2026-11-22T23:33:37-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/fr/video/v-nLr4uHm4RNc.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/nLr4uHm4RNc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Épisode 8 · Les utilitaires avec Leo | EatMeFirst</video:title>
+      <video:description>Leo montre comment exporter une copie de vos provisions et l’importer sur un autre appareil.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/nLr4uHm4RNc</video:player_loc>
+      <video:duration>242</video:duration>
+      <video:publication_date>2026-11-23T18:39:25-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -581,50 +625,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/6J_kGlnr30E</video:player_loc>
       <video:duration>287</video:duration>
       <video:publication_date>2026-11-21T23:39:34-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/fr/video/v-QHXi36LUW0g.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/QHXi36LUW0g/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Épisode 4 · Les courses avec Eva et Max | EatMeFirst</video:title>
-      <video:description>Eva et Max préparent la liste de courses et cochent les produits déjà dans le panier.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/QHXi36LUW0g</video:player_loc>
-      <video:duration>368</video:duration>
-      <video:publication_date>2026-11-21T06:39:33-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/fr/video/v-OlW-iNGogGw.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/OlW-iNGogGw/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Épisode 1 · Ajouter ses premiers produits avec Max | EatMeFirst</video:title>
-      <video:description>Max montre comment scanner un code-barres, ajouter des produits frais à la main, suivre les dates et sauvegarder ses provisions.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/OlW-iNGogGw</video:player_loc>
-      <video:duration>567</video:duration>
-      <video:publication_date>2026-11-21T00:51:35-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/fr/video/v-H71un24KeSs.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/H71un24KeSs/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Épisode 3 · L’inventaire avec Max | EatMeFirst</video:title>
-      <video:description>Max vous montre comment retrouver un produit et vérifier sa date dans l’inventaire.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/H71un24KeSs</video:player_loc>
-      <video:duration>194</video:duration>
-      <video:publication_date>2026-11-20T12:37:40-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/fr/video/v-p9OiTyL-CC0.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/p9OiTyL-CC0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Épisode 2 · Sorties et consommation avec Leo | EatMeFirst</video:title>
-      <video:description>Leo montre comment retirer un produit, enregistrer une consommation partielle et déplacer un article.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/p9OiTyL-CC0</video:player_loc>
-      <video:duration>177</video:duration>
-      <video:publication_date>2026-11-20T11:06:55-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -650,14 +650,14 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/de/video/v-FfMG2Ug0DTE.html</loc>
+    <loc>https://eatmefirst.alticino.it/de/video/v-6-X5HMErFDE.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/FfMG2Ug0DTE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Was wir zuerst wissen wollten · Folge 3 | Wie EatMeFirst entstand</video:title>
-      <video:description>Eva zeigt einen einfachen Trick, um Lebensmittel rechtzeitig aufzubrauchen.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/FfMG2Ug0DTE</video:player_loc>
-      <video:duration>60</video:duration>
-      <video:publication_date>2026-12-11T10:00:34-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/6-X5HMErFDE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Der vergessene Einkauf im Kühlschrank · Folge 1 | Wie EatMeFirst entstand</video:title>
+      <video:description>Eva erzählt, wie vergessene Lebensmittel im Kühlschrank zur Idee für EatMeFirst führten.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/6-X5HMErFDE</video:player_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-07T02:50:53-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -672,14 +672,14 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/de/video/v-6-X5HMErFDE.html</loc>
+    <loc>https://eatmefirst.alticino.it/de/video/v-FfMG2Ug0DTE.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/6-X5HMErFDE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Der vergessene Einkauf im Kühlschrank · Folge 1 | Wie EatMeFirst entstand</video:title>
-      <video:description>Eva erzählt, wie vergessene Lebensmittel im Kühlschrank zur Idee für EatMeFirst führten.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/6-X5HMErFDE</video:player_loc>
-      <video:duration>48</video:duration>
-      <video:publication_date>2026-12-07T02:50:53-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/FfMG2Ug0DTE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Was wir zuerst wissen wollten · Folge 3 | Wie EatMeFirst entstand</video:title>
+      <video:description>Eva zeigt einen einfachen Trick, um Lebensmittel rechtzeitig aufzubrauchen.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/FfMG2Ug0DTE</video:player_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-11T10:00:34-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -705,25 +705,58 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/de/video/v-yK7_jX29490.html</loc>
+    <loc>https://eatmefirst.alticino.it/de/video/v-fPzIoG3rEvk.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/yK7_jX29490/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Folge 8 · Dienstprogramme mit Leo | EatMeFirst</video:title>
-      <video:description>Leo zeigt, wie ihr eine Vorratskopie vom Handy exportiert und am Computer importiert, nach Updates sucht und zwischen zwei Optionen zum Zurücksetzen wählt.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/yK7_jX29490</video:player_loc>
-      <video:duration>242</video:duration>
-      <video:publication_date>2026-11-23T18:39:44-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/fPzIoG3rEvk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Goldlöckchen: Wie viel Milch ist noch übrig? 🥛 | EatMeFirst</video:title>
+      <video:description>Drei Schüsseln Haferbrei. Wie viel Milch ist noch übrig? Trag die Restmenge in EatMeFirst ein. Für immer kostenlos, ohne Anmeldung oder Installation.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/fPzIoG3rEvk</video:player_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-22T10:38:30-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/de/video/v-vZIAHhgRcGY.html</loc>
+    <loc>https://eatmefirst.alticino.it/de/video/v-AlO6WTJvGlI.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/vZIAHhgRcGY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Folge 7 · Spielerisch lernen mit Max, Eva und Leo | EatMeFirst</video:title>
-      <video:description>Max, Eva und Leo führen dich im Spiel durch deine ersten Schritte mit einem Beispielvorrat.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/vZIAHhgRcGY</video:player_loc>
-      <video:duration>205</video:duration>
-      <video:publication_date>2026-11-22T23:23:29-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AlO6WTJvGlI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Folge 1 · Die ersten Vorräte mit Max erfassen | EatMeFirst</video:title>
+      <video:description>Max zeigt, wie du einen Barcode scannst, frische Produkte von Hand erfasst, Haltbarkeitsdaten im Blick behältst und deinen Vorrat sicherst.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/AlO6WTJvGlI</video:player_loc>
+      <video:duration>567</video:duration>
+      <video:publication_date>2026-11-21T00:53:02-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/de/video/v-ghLfWchlLLM.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ghLfWchlLLM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Folge 2 · Entnahme und Verbrauch mit Leo | EatMeFirst</video:title>
+      <video:description>Leo zeigt, wie man einen Artikel entnimmt, Teilverbrauch erfasst und den Lagerort ändert. Die Beispiele: Kichererbsen, Milch, Salami und Wasserflaschen.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ghLfWchlLLM</video:player_loc>
+      <video:duration>162</video:duration>
+      <video:publication_date>2026-11-20T11:08:30-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/de/video/v-kvDW8P1R4JM.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/kvDW8P1R4JM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Folge 3 · Inventar mit Max | EatMeFirst</video:title>
+      <video:description>Max zeigt, wie du im Inventar ein Produkt findest und sein Datum überprüfst.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/kvDW8P1R4JM</video:player_loc>
+      <video:duration>168</video:duration>
+      <video:publication_date>2026-11-20T12:39:34-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/de/video/v-mD1jOBgX7CE.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mD1jOBgX7CE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Folge 4 · Einkaufen mit Eva und Max | EatMeFirst</video:title>
+      <video:description>Eva und Max erstellen eine Einkaufsliste und haken die Produkte im Einkaufswagen ab.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/mD1jOBgX7CE</video:player_loc>
+      <video:duration>368</video:duration>
+      <video:publication_date>2026-11-21T06:37:40-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -749,14 +782,25 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/de/video/v-fPzIoG3rEvk.html</loc>
+    <loc>https://eatmefirst.alticino.it/de/video/v-vZIAHhgRcGY.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/fPzIoG3rEvk/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Goldlöckchen: Wie viel Milch ist noch übrig? 🥛 | EatMeFirst</video:title>
-      <video:description>Drei Schüsseln Haferbrei. Wie viel Milch ist noch übrig? Trag die Restmenge in EatMeFirst ein. Für immer kostenlos, ohne Anmeldung oder Installation.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/fPzIoG3rEvk</video:player_loc>
-      <video:duration>15</video:duration>
-      <video:publication_date>2026-11-22T10:38:30-08:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/vZIAHhgRcGY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Folge 7 · Spielerisch lernen mit Max, Eva und Leo | EatMeFirst</video:title>
+      <video:description>Max, Eva und Leo führen dich im Spiel durch deine ersten Schritte mit einem Beispielvorrat.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/vZIAHhgRcGY</video:player_loc>
+      <video:duration>205</video:duration>
+      <video:publication_date>2026-11-22T23:23:29-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/de/video/v-yK7_jX29490.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/yK7_jX29490/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Folge 8 · Dienstprogramme mit Leo | EatMeFirst</video:title>
+      <video:description>Leo zeigt, wie ihr eine Vorratskopie vom Handy exportiert und am Computer importiert, nach Updates sucht und zwischen zwei Optionen zum Zurücksetzen wählt.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/yK7_jX29490</video:player_loc>
+      <video:duration>242</video:duration>
+      <video:publication_date>2026-11-23T18:39:44-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -771,50 +815,6 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/de/video/v-mD1jOBgX7CE.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/mD1jOBgX7CE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Folge 4 · Einkaufen mit Eva und Max | EatMeFirst</video:title>
-      <video:description>Eva und Max erstellen eine Einkaufsliste und haken die Produkte im Einkaufswagen ab.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/mD1jOBgX7CE</video:player_loc>
-      <video:duration>368</video:duration>
-      <video:publication_date>2026-11-21T06:37:40-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/de/video/v-AlO6WTJvGlI.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/AlO6WTJvGlI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Folge 1 · Die ersten Vorräte mit Max erfassen | EatMeFirst</video:title>
-      <video:description>Max zeigt, wie du einen Barcode scannst, frische Produkte von Hand erfasst, Haltbarkeitsdaten im Blick behältst und deinen Vorrat sicherst.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/AlO6WTJvGlI</video:player_loc>
-      <video:duration>567</video:duration>
-      <video:publication_date>2026-11-21T00:53:02-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/de/video/v-kvDW8P1R4JM.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/kvDW8P1R4JM/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Folge 3 · Inventar mit Max | EatMeFirst</video:title>
-      <video:description>Max zeigt, wie du im Inventar ein Produkt findest und sein Datum überprüfst.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/kvDW8P1R4JM</video:player_loc>
-      <video:duration>168</video:duration>
-      <video:publication_date>2026-11-20T12:39:34-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/de/video/v-ghLfWchlLLM.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/ghLfWchlLLM/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Folge 2 · Entnahme und Verbrauch mit Leo | EatMeFirst</video:title>
-      <video:description>Leo zeigt, wie man einen Artikel entnimmt, Teilverbrauch erfasst und den Lagerort ändert. Die Beispiele: Kichererbsen, Milch, Salami und Wasserflaschen.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/ghLfWchlLLM</video:player_loc>
-      <video:duration>162</video:duration>
-      <video:publication_date>2026-11-20T11:08:30-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://eatmefirst.alticino.it/de/video/v-pub8AMgmIcE.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/pub8AMgmIcE/hqdefault.jpg</video:thumbnail_loc>
@@ -823,39 +823,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/pub8AMgmIcE</video:player_loc>
       <video:duration>248</video:duration>
       <video:publication_date>2026-11-18T06:07:37-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/es/video/v-OhI1uVz-Oi4.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/OhI1uVz-Oi4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Lo primero que queríamos saber · Episodio 3 | Cómo nació EatMeFirst</video:title>
-      <video:description>Eva explica un truco para recordar qué alimentos conviene usar primero.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/OhI1uVz-Oi4</video:player_loc>
-      <video:duration>56</video:duration>
-      <video:publication_date>2026-12-11T10:00:10-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/es/video/v-iQx31JGWIfY.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/iQx31JGWIfY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Todo empezó durante una pausa para el café · Episodio 2 | Cómo nació EatMeFirst</video:title>
-      <video:description>Durante una pausa para el café, Eva le cuenta a Leo lo de la compra olvidada en la nevera. De esa conversación nace la idea de EatMeFirst.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/iQx31JGWIfY</video:player_loc>
-      <video:duration>54</video:duration>
-      <video:publication_date>2026-12-08T18:26:01-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/es/video/v-2RJr_UOHTVE.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/2RJr_UOHTVE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>¿Te hace falta una máquina del tiempo? | EatMeFirst</video:title>
-      <video:description>¿Quitaste el tarro equivocado? Con EatMeFirst puedes consultar las últimas 15 operaciones y corregir un error. Gratis en el navegador.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/2RJr_UOHTVE</video:player_loc>
-      <video:duration>15</video:duration>
-      <video:publication_date>2026-12-08T11:12:49-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -870,6 +837,39 @@
     </video:video>
   </url>
   <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-iQx31JGWIfY.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/iQx31JGWIfY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Todo empezó durante una pausa para el café · Episodio 2 | Cómo nació EatMeFirst</video:title>
+      <video:description>Durante una pausa para el café, Eva le cuenta a Leo lo de la compra olvidada en la nevera. De esa conversación nace la idea de EatMeFirst.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/iQx31JGWIfY</video:player_loc>
+      <video:duration>54</video:duration>
+      <video:publication_date>2026-12-08T18:26:01-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-OhI1uVz-Oi4.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OhI1uVz-Oi4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Lo primero que queríamos saber · Episodio 3 | Cómo nació EatMeFirst</video:title>
+      <video:description>Eva explica un truco para recordar qué alimentos conviene usar primero.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/OhI1uVz-Oi4</video:player_loc>
+      <video:duration>56</video:duration>
+      <video:publication_date>2026-12-11T10:00:10-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-2RJr_UOHTVE.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/2RJr_UOHTVE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>¿Te hace falta una máquina del tiempo? | EatMeFirst</video:title>
+      <video:description>¿Quitaste el tarro equivocado? Con EatMeFirst puedes consultar las últimas 15 operaciones y corregir un error. Gratis en el navegador.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/2RJr_UOHTVE</video:player_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-08T11:12:49-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://eatmefirst.alticino.it/es/video/v-zvPkE5rhUo8.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/zvPkE5rhUo8/hqdefault.jpg</video:thumbnail_loc>
@@ -878,50 +878,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/zvPkE5rhUo8</video:player_loc>
       <video:duration>12</video:duration>
       <video:publication_date>2026-12-03T12:03:48-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/es/video/v-Rm6yQ1zDky0.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Rm6yQ1zDky0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 8 · Utilidades con Leo | EatMeFirst</video:title>
-      <video:description>Leo explica cómo exportar una copia de la despensa e importarla en otro dispositivo.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Rm6yQ1zDky0</video:player_loc>
-      <video:duration>242</video:duration>
-      <video:publication_date>2026-11-23T18:40:21-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/es/video/v-k7WZ_gDmyUI.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/k7WZ_gDmyUI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 7 · Aprende jugando con Max, Eva y Leo | EatMeFirst</video:title>
-      <video:description>Aprende a gestionar una despensa de ejemplo jugando con Max, Eva y Leo.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/k7WZ_gDmyUI</video:player_loc>
-      <video:duration>207</video:duration>
-      <video:publication_date>2026-11-22T23:17:16-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/es/video/v-e8GK33v5cb0.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/e8GK33v5cb0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 6 · Estadísticas con Leo | EatMeFirst</video:title>
-      <video:description>Leo utiliza datos de ejemplo para enseñar a leer las estadísticas de consumo.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/e8GK33v5cb0</video:player_loc>
-      <video:duration>183</video:duration>
-      <video:publication_date>2026-11-22T11:35:23-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/es/video/v-fBKFhkXL9F0.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/fBKFhkXL9F0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 5 · Las últimas 15 operaciones con Max | EatMeFirst</video:title>
-      <video:description>Max explica cómo consultar las últimas 15 operaciones y corregir un error.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/fBKFhkXL9F0</video:player_loc>
-      <video:duration>284</video:duration>
-      <video:publication_date>2026-11-22T11:34:06-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -936,28 +892,6 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/es/video/v-TaTcNELZNAA.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/TaTcNELZNAA/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>EatMeFirst · Organiza tu despensa, nevera y congelador, incluso sin códigos de barras</video:title>
-      <video:description>Organiza tu despensa, nevera y congelador, incluso sin códigos de barras.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/TaTcNELZNAA</video:player_loc>
-      <video:duration>287</video:duration>
-      <video:publication_date>2026-11-21T23:41:21-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/es/video/v-A911lj4BoxI.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/A911lj4BoxI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 4 · La compra con Eva y Max | EatMeFirst</video:title>
-      <video:description>Eva y Max preparan la lista de la compra y marcan los productos que ya están en el carrito.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/A911lj4BoxI</video:player_loc>
-      <video:duration>368</video:duration>
-      <video:publication_date>2026-11-21T06:38:36-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://eatmefirst.alticino.it/es/video/v-oV1h0Vk1kcM.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/oV1h0Vk1kcM/hqdefault.jpg</video:thumbnail_loc>
@@ -966,17 +900,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/oV1h0Vk1kcM</video:player_loc>
       <video:duration>567</video:duration>
       <video:publication_date>2026-11-21T00:54:25-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/es/video/v-vT9IY5Uh1RY.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/vT9IY5Uh1RY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Episodio 3 · El inventario con Max | EatMeFirst</video:title>
-      <video:description>Max enseña a buscar un producto en el inventario y consultar su fecha y ubicación.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/vT9IY5Uh1RY</video:player_loc>
-      <video:duration>170</video:duration>
-      <video:publication_date>2026-11-20T12:41:00-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -991,6 +914,83 @@
     </video:video>
   </url>
   <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-vT9IY5Uh1RY.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/vT9IY5Uh1RY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 3 · El inventario con Max | EatMeFirst</video:title>
+      <video:description>Max enseña a buscar un producto en el inventario y consultar su fecha y ubicación.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/vT9IY5Uh1RY</video:player_loc>
+      <video:duration>170</video:duration>
+      <video:publication_date>2026-11-20T12:41:00-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-A911lj4BoxI.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/A911lj4BoxI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 4 · La compra con Eva y Max | EatMeFirst</video:title>
+      <video:description>Eva y Max preparan la lista de la compra y marcan los productos que ya están en el carrito.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/A911lj4BoxI</video:player_loc>
+      <video:duration>368</video:duration>
+      <video:publication_date>2026-11-21T06:38:36-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-fBKFhkXL9F0.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/fBKFhkXL9F0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 5 · Las últimas 15 operaciones con Max | EatMeFirst</video:title>
+      <video:description>Max explica cómo consultar las últimas 15 operaciones y corregir un error.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/fBKFhkXL9F0</video:player_loc>
+      <video:duration>284</video:duration>
+      <video:publication_date>2026-11-22T11:34:06-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-e8GK33v5cb0.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/e8GK33v5cb0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 6 · Estadísticas con Leo | EatMeFirst</video:title>
+      <video:description>Leo utiliza datos de ejemplo para enseñar a leer las estadísticas de consumo.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/e8GK33v5cb0</video:player_loc>
+      <video:duration>183</video:duration>
+      <video:publication_date>2026-11-22T11:35:23-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-k7WZ_gDmyUI.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/k7WZ_gDmyUI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 7 · Aprende jugando con Max, Eva y Leo | EatMeFirst</video:title>
+      <video:description>Aprende a gestionar una despensa de ejemplo jugando con Max, Eva y Leo.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/k7WZ_gDmyUI</video:player_loc>
+      <video:duration>207</video:duration>
+      <video:publication_date>2026-11-22T23:17:16-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-Rm6yQ1zDky0.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Rm6yQ1zDky0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Episodio 8 · Utilidades con Leo | EatMeFirst</video:title>
+      <video:description>Leo explica cómo exportar una copia de la despensa e importarla en otro dispositivo.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Rm6yQ1zDky0</video:player_loc>
+      <video:duration>242</video:duration>
+      <video:publication_date>2026-11-23T18:40:21-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-TaTcNELZNAA.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/TaTcNELZNAA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>EatMeFirst · Organiza tu despensa, nevera y congelador, incluso sin códigos de barras</video:title>
+      <video:description>Organiza tu despensa, nevera y congelador, incluso sin códigos de barras.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/TaTcNELZNAA</video:player_loc>
+      <video:duration>287</video:duration>
+      <video:publication_date>2026-11-21T23:41:21-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://eatmefirst.alticino.it/es/video/v-Bp5igttaL_E.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Bp5igttaL_E/hqdefault.jpg</video:thumbnail_loc>
@@ -999,28 +999,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/Bp5igttaL_E</video:player_loc>
       <video:duration>248</video:duration>
       <video:publication_date>2026-11-18T06:09:09-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/pt/video/v-ltbMam4zKzc.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/ltbMam4zKzc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>O que a gente queria saber primeiro · Episódio 3 | Como nasceu o EatMeFirst</video:title>
-      <video:description>Eva conta uma dica simples para lembrar quais alimentos usar primeiro.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/ltbMam4zKzc</video:player_loc>
-      <video:duration>64</video:duration>
-      <video:publication_date>2026-12-11T10:00:35-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/pt/video/v-E-5_G96gbmc.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/E-5_G96gbmc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Tudo começou numa pausa para o café · Episódio 2 | Como nasceu o EatMeFirst</video:title>
-      <video:description>Numa pausa para o café, Eva conta ao Leo sobre as compras que ficaram na geladeira. Dessa conversa nasce a ideia do EatMeFirst.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/E-5_G96gbmc</video:player_loc>
-      <video:duration>60</video:duration>
-      <video:publication_date>2026-12-08T19:16:45-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -1035,6 +1013,28 @@
     </video:video>
   </url>
   <url>
+    <loc>https://eatmefirst.alticino.it/pt/video/v-E-5_G96gbmc.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/E-5_G96gbmc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Tudo começou numa pausa para o café · Episódio 2 | Como nasceu o EatMeFirst</video:title>
+      <video:description>Numa pausa para o café, Eva conta ao Leo sobre as compras que ficaram na geladeira. Dessa conversa nasce a ideia do EatMeFirst.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/E-5_G96gbmc</video:player_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-08T19:16:45-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/pt/video/v-ltbMam4zKzc.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ltbMam4zKzc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>O que a gente queria saber primeiro · Episódio 3 | Como nasceu o EatMeFirst</video:title>
+      <video:description>Eva conta uma dica simples para lembrar quais alimentos usar primeiro.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ltbMam4zKzc</video:player_loc>
+      <video:duration>64</video:duration>
+      <video:publication_date>2026-12-11T10:00:35-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://eatmefirst.alticino.it/ar/video/v-Y3ZP-OoFSOo.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Y3ZP-OoFSOo/hqdefault.jpg</video:thumbnail_loc>
@@ -1045,12 +1045,84 @@
       <video:publication_date>2026-11-26T18:32:49-08:00</video:publication_date>
     </video:video>
   </url>
-  <url><loc>https://eatmefirst.alticino.it/teatro.html</loc><video:video><video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/it.jpg</video:thumbnail_loc><video:title>Le 4 applicazioni · Guarda lo spettacolo | Teatro Internet</video:title><video:description>Le 4 applicazioni · Ingresso libero. EatMeFirst — Dispensa e scadenze. OrtoFirst — Organizza i lavori dell’orto. Guardaroba · Agenda — Impegni di casa e lavori in garage.</video:description><video:content_loc>https://eatmefirst.alticino.it/teatro/it.mp4</video:content_loc><video:duration>36</video:duration></video:video></url>
-  <url><loc>https://eatmefirst.alticino.it/en/teatro.html</loc><video:video><video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/en.jpg</video:thumbnail_loc><video:title>The 4 Apps · Watch the show | Teatro Internet</video:title><video:description>The 4 Apps · Free admission. EatMeFirst — Pantry and expiry dates. OrtoFirst — Plan your garden tasks. Wardrobe · Planner — Home and garage tasks.</video:description><video:content_loc>https://eatmefirst.alticino.it/teatro/en.mp4</video:content_loc><video:duration>36</video:duration></video:video></url>
-  <url><loc>https://eatmefirst.alticino.it/de/teatro.html</loc><video:video><video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/de.jpg</video:thumbnail_loc><video:title>Die 4 Apps · Vorstellung ansehen | Teatro Internet</video:title><video:description>Die 4 Apps · Eintritt frei. EatMeFirst — Vorräte und Haltbarkeit. OrtoFirst — Gartenarbeit planen. Kleiderschrank · Kalender — Aufgaben in Haus und Garage.</video:description><video:content_loc>https://eatmefirst.alticino.it/teatro/de.mp4</video:content_loc><video:duration>36</video:duration></video:video></url>
-  <url><loc>https://eatmefirst.alticino.it/fr/teatro.html</loc><video:video><video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/fr.jpg</video:thumbnail_loc><video:title>Les 4 applis · Voir le spectacle | Teatro Internet</video:title><video:description>Les 4 applis · Entrée libre. EatMeFirst — Provisions et dates limites. OrtoFirst — Organisez les travaux du potager. Garde-robe · Agenda — Maison et garage.</video:description><video:content_loc>https://eatmefirst.alticino.it/teatro/fr.mp4</video:content_loc><video:duration>36</video:duration></video:video></url>
-  <url><loc>https://eatmefirst.alticino.it/es/teatro.html</loc><video:video><video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/es.jpg</video:thumbnail_loc><video:title>Las 4 apps · Ver el espectáculo | Teatro Internet</video:title><video:description>Las 4 apps · Entrada libre. EatMeFirst — Despensa y caducidades. OrtoFirst — Organiza las tareas del huerto. Armario · Agenda — Tareas de casa y del garaje.</video:description><video:content_loc>https://eatmefirst.alticino.it/teatro/es.mp4</video:content_loc><video:duration>36</video:duration></video:video></url>
-  <url><loc>https://eatmefirst.alticino.it/pt/teatro.html</loc><video:video><video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/pt.jpg</video:thumbnail_loc><video:title>Os 4 aplicativos · Assista ao espetáculo | Teatro Internet</video:title><video:description>Os 4 aplicativos · Entrada gratuita. EatMeFirst — Despensa e validade. OrtoFirst — Organize as tarefas da horta. Guarda-roupa · Agenda — Tarefas de casa e da garagem.</video:description><video:content_loc>https://eatmefirst.alticino.it/teatro/pt.mp4</video:content_loc><video:duration>36</video:duration></video:video></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/teatro.html</loc><video:video><video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/ja.jpg</video:thumbnail_loc><video:title>４つのアプリ · 公演を見る | Teatro Internet</video:title><video:description>４つのアプリ · 入場無料. EatMeFirst — 食品の在庫と期限を管理. OrtoFirst — 家庭菜園の作業を計画. クローゼット · スケジュール帳 — 家の用事やガレージの作業.</video:description><video:content_loc>https://eatmefirst.alticino.it/teatro/ja.mp4</video:content_loc><video:duration>36</video:duration></video:video></url>
-  <url><loc>https://eatmefirst.alticino.it/ar/teatro.html</loc><video:video><video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/ar.jpg</video:thumbnail_loc><video:title>أربعة تطبيقات · شاهد العرض | Teatro Internet</video:title><video:description>أربعة تطبيقات · الدخول مجاني. EatMeFirst — المؤن وتواريخ الصلاحية. OrtoFirst — تنظيم أعمال حديقة الخضروات. خزانة الملابس · المفكرة — مهام المنزل وأعمال المرآب.</video:description><video:content_loc>https://eatmefirst.alticino.it/teatro/ar.mp4</video:content_loc><video:duration>36</video:duration></video:video></url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/teatro.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/it.jpg</video:thumbnail_loc>
+      <video:title>Le 4 applicazioni · Guarda lo spettacolo | Teatro Internet</video:title>
+      <video:description>Le 4 applicazioni · Ingresso libero. EatMeFirst — Dispensa e scadenze. OrtoFirst — Organizza i lavori dell’orto. Guardaroba · Agenda — Impegni di casa e lavori in garage.</video:description>
+      <video:content_loc>https://eatmefirst.alticino.it/teatro/it.mp4</video:content_loc>
+      <video:duration>36</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/teatro.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/en.jpg</video:thumbnail_loc>
+      <video:title>The 4 Apps · Watch the show | Teatro Internet</video:title>
+      <video:description>The 4 Apps · Free admission. EatMeFirst — Pantry and expiry dates. OrtoFirst — Plan your garden tasks. Wardrobe · Planner — Home and garage tasks.</video:description>
+      <video:content_loc>https://eatmefirst.alticino.it/teatro/en.mp4</video:content_loc>
+      <video:duration>36</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/de/teatro.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/de.jpg</video:thumbnail_loc>
+      <video:title>Die 4 Apps · Vorstellung ansehen | Teatro Internet</video:title>
+      <video:description>Die 4 Apps · Eintritt frei. EatMeFirst — Vorräte und Haltbarkeit. OrtoFirst — Gartenarbeit planen. Kleiderschrank · Kalender — Aufgaben in Haus und Garage.</video:description>
+      <video:content_loc>https://eatmefirst.alticino.it/teatro/de.mp4</video:content_loc>
+      <video:duration>36</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/fr/teatro.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/fr.jpg</video:thumbnail_loc>
+      <video:title>Les 4 applis · Voir le spectacle | Teatro Internet</video:title>
+      <video:description>Les 4 applis · Entrée libre. EatMeFirst — Provisions et dates limites. OrtoFirst — Organisez les travaux du potager. Garde-robe · Agenda — Maison et garage.</video:description>
+      <video:content_loc>https://eatmefirst.alticino.it/teatro/fr.mp4</video:content_loc>
+      <video:duration>36</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/es/teatro.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/es.jpg</video:thumbnail_loc>
+      <video:title>Las 4 apps · Ver el espectáculo | Teatro Internet</video:title>
+      <video:description>Las 4 apps · Entrada libre. EatMeFirst — Despensa y caducidades. OrtoFirst — Organiza las tareas del huerto. Armario · Agenda — Tareas de casa y del garaje.</video:description>
+      <video:content_loc>https://eatmefirst.alticino.it/teatro/es.mp4</video:content_loc>
+      <video:duration>36</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/pt/teatro.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/pt.jpg</video:thumbnail_loc>
+      <video:title>Os 4 aplicativos · Assista ao espetáculo | Teatro Internet</video:title>
+      <video:description>Os 4 aplicativos · Entrada gratuita. EatMeFirst — Despensa e validade. OrtoFirst — Organize as tarefas da horta. Guarda-roupa · Agenda — Tarefas de casa e da garagem.</video:description>
+      <video:content_loc>https://eatmefirst.alticino.it/teatro/pt.mp4</video:content_loc>
+      <video:duration>36</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/teatro.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/ja.jpg</video:thumbnail_loc>
+      <video:title>４つのアプリ · 公演を見る | Teatro Internet</video:title>
+      <video:description>４つのアプリ · 入場無料. EatMeFirst — 食品の在庫と期限を管理. OrtoFirst — 家庭菜園の作業を計画. クローゼット · スケジュール帳 — 家の用事やガレージの作業.</video:description>
+      <video:content_loc>https://eatmefirst.alticino.it/teatro/ja.mp4</video:content_loc>
+      <video:duration>36</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ar/teatro.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://eatmefirst.alticino.it/teatro/ar.jpg</video:thumbnail_loc>
+      <video:title>أربعة تطبيقات · شاهد العرض | Teatro Internet</video:title>
+      <video:description>أربعة تطبيقات · الدخول مجاني. EatMeFirst — المؤن وتواريخ الصلاحية. OrtoFirst — تنظيم أعمال حديقة الخضروات. خزانة الملابس · المفكرة — مهام المنزل وأعمال المرآب.</video:description>
+      <video:content_loc>https://eatmefirst.alticino.it/teatro/ar.mp4</video:content_loc>
+      <video:duration>36</video:duration>
+    </video:video>
+  </url>
 </urlset>
