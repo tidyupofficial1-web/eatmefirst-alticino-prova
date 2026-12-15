@@ -5,6 +5,13 @@
       document.querySelector('script[data-goatcounter]')) return;
 
   const pages = new Map([
+    ['/markets.html', 'markets'],
+    ['/frozen-rice.html', 'frozen-rice'],
+    ['/market-basket.html', 'market-basket'],
+    ['/balcony-basil.html', 'balcony-basil'],
+    ['/ski-gloves.html', 'ski-gloves'],
+    ['/oil-change.html', 'oil-change'],
+
     ['/teatro.html', 'teatro'],
     ['/scena-prima.html', 'scena-prima'],
     ['/ortofirst.html', 'ortofirst'],
@@ -31,7 +38,7 @@
     ['/consumi.html', 'consumi'],
     ['/controllo-inventario.html', 'controllo-inventario']
   ]);
-  const match = location.pathname.match(/^\/(en|fr|de|es|pt|ja|ar)\//);
+  const match = location.pathname.match(/^\/(en|fr|de|es|pt|ja|ar|ko)\//);
   const localPath = match ? location.pathname.slice(match[0].length - 1) : location.pathname;
   const video = localPath.match(/^\/video\/(?:v-([a-zA-Z0-9_-]{11})\.html|((?:eva|tutorial|shorts|more|facebook|instagram|linkedin|tiktok)(?:\/[1-9]\d*)?)\/)?$/);
   const key = video ? 'video/' + (video[1] || video[2] || 'index') : pages.get(localPath);
