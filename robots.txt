@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 Sitemap: https://eatmefirst.alticino.it/sitemap.xml
 Sitemap: https://eatmefirst.alticino.it/sitemap-video.xml
+Sitemap: https://eatmefirst.alticino.it/sitemap-app.xml
+Sitemap: https://eatmefirst.alticino.it/sitemap-lingue.xml
+Sitemap: https://eatmefirst.alticino.it/sitemap-immagini.xml

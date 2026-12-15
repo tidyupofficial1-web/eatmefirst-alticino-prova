@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="../../js/accesso-app.js?v=termini-20261201" data-lang="EN"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EatMeFirst - Add products to your inventory</title>
+    <meta name="description" content="Add food and household products to your local EatMeFirst inventory, with barcode lookup, categories and product dates.">
+    <meta name="robots" content="index,follow">
+
+    <!-- Libreria per la scansione live del codice a barre -->
+    <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+
+    <style>
+        :root {
+            --bg-color: #12181b;
+            --card-bg: #1e272c;
+            --primary-color: #2ecc71;
+            --text-color: #e0e6ed;
+            --text-muted: #a0aec0;
+            --border-color: #2d3748;
+            --postit-bg: #fff59d;
+            --postit-text: #333333;
+            --info-bg: #1a2634;
+            --info-border: #3182ce;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 10px;
+        }
+
+        /* Carta Intestata Superiore Standard */
+        .top-navbar {
+            width: 100%;
+            max-width: 950px;
+            background-color: #101416;
+            padding: 12px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 15px;
+            border-radius: 8px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .brand-logo img { height: 32px; width: auto; }
+
+        .navbar-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .language-flags {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .flag-icon {
+            width: 26px;
+            height: 17px;
+            cursor: pointer;
+            object-fit: cover;
+            border-radius: 3px;
+            transition: transform 0.2s, opacity 0.2s;
+            border: 1px solid rgba(255,255,255,0.2);
+            opacity: 0.6;
+            display: inline-block;
+        }
+
+        .flag-icon:hover {
+            transform: scale(1.15);
+            opacity: 1;
+        }
+
+        .container {
+            max-width: 950px;
+            width: 100%;
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 18px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            border: 1px solid var(--border-color);
+        }
+
+        /* Finestra Overlay Scanner Live */
+        #scanner-overlay {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 9999;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        #scanner-container {
+            width: 100%;
+            max-width: 450px;
+            background: #000;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-chiudi-scanner {
+            margin-top: 20px;
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        /* Presentazione di Max con Avatar SOPRA al testo */
+        .max-presentation-box {
+            background-color: var(--info-bg);
+            border: 1px solid var(--info-border);
+            border-left: 4px solid var(--info-border);
+            border-radius: 8px;
+            padding: 18px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .max-avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: 2px solid var(--primary-color);
+            object-fit: cover;
+            margin-bottom: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .max-text-content h3 {
+            color: var(--primary-color);
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+        }
+
+        .max-text-content p {
+            font-size: 0.93rem;
+            line-height: 1.6;
+            color: var(--text-color);
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .max-actions {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .btn-max-action {
+            background: #101416;
+            border: 1px solid var(--border-color);
+            color: var(--text-color);
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-max-action:hover {
+            border-color: var(--primary-color);
+            background: rgba(46, 204, 113, 0.1);
+        }
+
+        .header-title {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Griglia principale */
+        .form-grid {
+            display: grid;
+            grid-template-columns: 260px 1fr;
+            gap: 20px;
+            align-items: start;
+        }
+
+        .sidebar-scanner-box {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn-scan-main {
+            width: 100%;
+            padding: 12px;
+            font-size: 1rem;
+            justify-content: center;
+            background-color: var(--primary-color);
+            color: #12181b;
+            font-weight: bold;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: opacity 0.2s;
+        }
+
+        .btn-scan-main:hover {
+            opacity: 0.9;
+        }
+
+        .product-image-box {
+            width: 100%;
+            height: 200px;
+            background: #101416;
+            border: 2px dashed var(--border-color);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            flex-direction: column;
+            gap: 8px;
+            position: relative;
+        }
+
+        .product-image-box img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+        }
+
+        .peso-badge {
+            font-size: 0.8rem;
+            background: #101416;
+            padding: 2px 8px;
+            border-radius: 4px;
+            color: var(--primary-color);
+            border: 1px solid var(--border-color);
+        }
+
+        .form-fields {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .row-group-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .field-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .label-with-postit {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        label {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            font-weight: bold;
+        }
+
+        .postit-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.78rem;
+            background: rgba(255, 245, 157, 0.15);
+            border: 1px solid rgba(255, 245, 157, 0.4);
+            color: #fff59d;
+            padding: 2px 6px;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .postit-link:hover {
+            background: rgba(255, 245, 157, 0.3);
+            transform: scale(1.05);
+        }
+        .postit-icon {
+            width: 14px;
+            height: 14px;
+            object-fit: contain;
+        }
+
+        input[type="text"], input[type="number"], input[type="date"], select, textarea {
+            width: 100%;
+            background: #101416;
+            border: 1px solid var(--border-color);
+            color: var(--text-color);
+            padding: 10px 12px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: var(--primary-color);
+            outline: none;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #101416;
+            border: 1px solid var(--border-color);
+            padding: 10px 12px;
+            border-radius: 8px;
+            height: 42px;
+            cursor: pointer;
+        }
+
+        .checkbox-group input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--primary-color);
+            cursor: pointer;
+        }
+
+        .scadenza-options-box {
+            background: #101416;
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .scadenza-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .scadenza-row select, .scadenza-row input {
+            padding: 6px 10px;
+            font-size: 0.9rem;
+        }
+
+        .info-tech {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            background: #101416;
+            padding: 10px 14px;
+            border-radius: 6px;
+            border-left: 3px solid var(--primary-color);
+            line-height: 1.4;
+        }
+
+        .actions {
+            margin-top: 25px;
+            display: flex;
+            gap: 12px;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+            font-size: 0.95rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn-primary { background-color: var(--primary-color); color: #12181b; }
+        .btn-primary:hover { opacity: 0.9; }
+        .btn-secondary { background-color: var(--border-color); color: var(--text-color); }
+        .btn-secondary:hover { background-color: #3e4c62; }
+
+        /* Responsive Mobile a piena larghezza */
+        @media (max-width: 768px) {
+            body { padding: 5px; }
+            .container { padding: 12px; border-radius: 8px; }
+            .form-grid { grid-template-columns: 1fr; gap: 15px; }
+            .row-group-2 { grid-template-columns: 1fr; }
+            .product-image-box { height: 170px; }
+            .actions { justify-content: stretch; }
+            .actions .btn { flex: 1; justify-content: center; }
+        }
+    </style>
+<link rel="stylesheet" href="../../css/responsive-it.css">
+<link rel="stylesheet" href="../../css/collegamenti.css">
+<script defer src="../../js/analytics-consenso.js?v=removed-20261116"></script>
+<script defer src="../../js/contatore-visite.js?v=goat-1" data-visita="carico"></script>
+<link rel="stylesheet" href="../../css/language-picker.css?v=2">
+<script defer src="../../js/contatore-riservato.js" data-area="app-eatmefirst"></script><link rel="stylesheet" href="../../css/trafiletti-negozi.css?v=1">
+<link rel="canonical" href="https://eatmefirst.alticino.it/eatmefirst-site/EN/load/load.html"></head>
+<body>
+
+<!-- Finestra Overlay Scanner Live -->
+<div id="scanner-overlay">
+    <div id="scanner-container"></div>
+    <button type="button" class="btn-chiudi-scanner" onclick="chiudiScannerLive()">❌ Close scanner</button>
+</div>
+
+<!-- Carta Intestata Superiore -->
+<header class="top-navbar">
+    <a href="../menu.html" class="brand-logo">
+        <img src="../../IMG/logo_1024_white-png-responsive-1024.webp" srcset="../../IMG/logo_1024_white-png-responsive-640.webp 640w, ../../IMG/logo_1024_white-png-responsive-1024.webp 1024w" sizes="100vw" alt="EatMeFirst Logo">
+        <span>EatMeFirst</span>
+    </a>
+    
+    <div class="navbar-right">
+        <details class="language-picker"><summary>Languages</summary><div class="language-picker-list"><a href="../../IT/carico/carico.html" lang="it">Italiano</a><a href="load.html" lang="en" aria-current="page">English</a><a href="../../DE/lagerung/einlagerung.html" lang="de">Deutsch</a><a href="../../FR/chargement/chargement.html" lang="fr">Français</a><a href="../../ES/carga/carga-productos.html" lang="es">Español</a><a href="../../JA/load/load.html" lang="ja" hreflang="ja" dir="ltr">日本語</a><a href="../../PT/load/load.html" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português (Brasil)</a><a href="../../AR/load/load.html" lang="ar" hreflang="ar" dir="rtl">العربية</a></div></details>
+        <a href="../menu.html" class="btn btn-secondary" style="padding: 6px 10px; font-size: 0.8rem;">🏠 Menu</a>
+    </div>
+</header>
+<div style="text-align:right;margin:8px 20px"><a href="../operations/index.html" style="color:#79c0ff">↩ Last 15 operations</a></div>
+
+<div class="container">
+
+    <!-- PRESENTAZIONE DI MAX (Avatar sopra e testo dettagliato) -->
+    <div id="maxPresentationBox" class="max-presentation-box" style="display: none;">
+        <img src="../../IMG/avatar_max-png-responsive-338.webp" alt="Max Avatar" class="max-avatar">
+        <div class="max-text-content">
+            <h3 id="max-title">Hi from Max! Let’s add your shopping</h3>
+            <p id="max-text">Here’s where you add your shopping. Food, paper napkins, cleaning products, toiletries… there’s room for the whole household! I’ll remember your locations and categories, and suggest your last store, so you don’t have to type everything again. Eva says I’d forget my own head without a list! Need a hand with a field? Open its little yellow help note.</p>
+            <div class="max-actions">
+                <button type="button" class="btn-max-action" onclick="chiudiMaxTemporaneo()">Close</button>
+                <button type="button" class="btn-max-action" onclick="chiudiMaxDefinitivo()">Do not show again</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-title">
+        <h1>📦 Add a product to your inventory</h1>
+    </div>
+
+    <section id="catalogo-ricordato" hidden style="margin:18px 0;padding:16px;border:1px solid #39434f;border-radius:10px">
+        <label for="scegli-catalogo">Products remembered after “Fresh start”</label>
+        <select id="scegli-catalogo" onchange="usaProdottoCatalogo(this.value)" style="width:100%;margin-top:8px"><option value="">Choose a product to add again…</option></select>
+        <p>Enter the quantities and date for this new purchase. Nothing is added until you confirm the save.</p>
+    </section>
+    <div class="form-grid">
+        <div class="sidebar-scanner-box">
+            <button type="button" class="btn-scan-main" onclick="avviaScannerLive()">
+                📷 Scan barcode
+            </button>
+
+            <div id="box-foto-prodotto" class="product-image-box">
+                <img id="prodotto-foto" src="../../IMG/logo_1024_white-png-responsive-1024.webp" srcset="../../IMG/logo_1024_white-png-responsive-640.webp 640w, ../../IMG/logo_1024_white-png-responsive-1024.webp 1024w" sizes="100vw" data-foto-prodotto="" alt="EatMeFirst logo: product photo unavailable">
+                <div id="prodotto-peso-badge" class="peso-badge" style="display:none;"></div>
+            </div>
+        </div>
+
+        <div class="form-fields">
+            <div class="field-group">
+                <div class="label-with-postit">
+                    <label>Barcode</label>
+                    <a href="guide-barcode-scanning.html" class="postit-link" target="_blank">
+                        <img src="../../IMG/biglietto_info.jpg" alt="Info" class="postit-icon"> Scanning help
+                    </a>
+                </div>
+                <small id="lingua-nome-catalogo" style="display:block;margin-bottom:8px">If the catalogue doesn’t have the product name in your language, you’ll see the original name. You can edit it before saving.</small>
+                <input type="text" id="prodotto-barcode" aria-describedby="lingua-nome-catalogo" inputmode="numeric" oninput="annullaRicercaCodice()" placeholder="Type or paste the barcode" onkeydown="if (event.key === 'Enter') { event.preventDefault(); cercaCodiceManuale(); }">
+                <button type="button" class="btn btn-secondary" style="margin-top:8px" onclick="cercaCodiceManuale()">Find product</button>
+                <small id="esito-ricerca-codice" role="status" aria-live="polite" style="display:block;margin-top:8px">You can also leave the barcode empty and enter the product yourself.</small>
+            </div>
+
+            <div class="field-group">
+                <div class="label-with-postit">
+                    <label>Description / Product name</label>
+                    <a href="guide-product-name.html" class="postit-link" target="_blank">
+                        <img src="../../IMG/biglietto_info.jpg" alt="Info" class="postit-icon"> Name help
+                    </a>
+                </div>
+                <input type="text" id="prodotto-nome" placeholder="Product name…">
+            </div>
+
+            <div class="row-group-2">
+                <div class="field-group">
+                    <div class="label-with-postit">
+                        <label>Product category</label>
+                        <a href="guide-category.html" class="postit-link" target="_blank">
+                            <img src="../../IMG/biglietto_info.jpg" alt="Info" class="postit-icon"> Category help
+                        </a>
+                    </div>
+                    <input type="text" id="prodotto-categoria" list="categorie-carico" placeholder="Choose or type a category" oninput="EatCategorie.cambiaCategoria()">
+                    <label for="prodotto-sottocategoria" style="display:block;margin-top:10px">Subcategory (optional)</label>
+                    <input type="text" id="prodotto-sottocategoria" list="sottocategorie-carico" placeholder="Choose or type a subcategory">
+                    <small>Choose the category first. You can enter new names: they will be remembered after saving.</small>
+                </div>
+                <div class="field-group">
+                    <div class="label-with-postit">
+                        <label>Location (where it goes)</label>
+                        <a href="guide-location.html" class="postit-link" target="_blank">
+                            <img src="../../IMG/biglietto_info.jpg" alt="Info" class="postit-icon"> Location help
+                        </a>
+                    </div>
+                    <input type="text" id="prodotto-ubicazione" list="ubicazioni-carico" placeholder="E.g. Fridge, Cellar, Cupboard…">
+                </div>
+            </div>
+
+            <div class="row-group-2">
+                <div class="field-group">
+                    <div class="row-group-2" style="gap: 8px;">
+                        <div>
+                            <div class="label-with-postit">
+                                <label>Packs purchased</label>
+                                <a href="guide-quantity.html" class="postit-link" target="_blank">
+                                    <img src="../../IMG/biglietto_info.jpg" alt="Info" class="postit-icon"> Help
+                                </a>
+                            </div>
+                            <input type="number" id="prodotto-quantita" value="1" min="1">
+                        </div>
+                        <div>
+                            <div class="label-with-postit">
+                                <label>Items per pack</label>
+                                <a href="guide-pieces.html" class="postit-link" target="_blank">
+                                    <img src="../../IMG/biglietto_info.jpg" alt="Info" class="postit-icon"> Help
+                                </a>
+                            </div>
+                            <input type="number" id="prodotto-pezzi" value="1" min="1">
+                        </div>
+                    </div>
+                </div>
+                <div class="field-group">
+                    <div class="label-with-postit">
+                        <label>Date option</label>
+                        <a href="guide-mandatory.html" class="postit-link" target="_blank">
+                            <img src="../../IMG/biglietto_info.jpg" alt="Info" class="postit-icon"> Strict date help
+                        </a>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="prodotto-tassativo">
+                        <label for="prodotto-tassativo">🔒 Strict date</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="field-group">
+                <div class="label-with-postit">
+                    <label>Supplier / Store</label>
+                    <a href="guide-supplier.html" class="postit-link" target="_blank">
+                        <img src="../../IMG/biglietto_info.jpg" alt="Info" class="postit-icon"> Store help
+                    </a>
+                </div>
+                <input type="text" id="prodotto-fornitore" placeholder="E.g. Supermarket, Market, Local shop…">
+            </div>
+
+            <div class="field-group">
+                <div class="label-with-postit">
+                    <label>Product date</label>
+                    <a href="guide-expiration.html" class="postit-link" target="_blank">
+                        <img src="../../IMG/biglietto_info.jpg" alt="Info" class="postit-icon"> Date help
+                    </a>
+                </div>
+                <div class="scadenza-options-box">
+                    <div class="scadenza-row">
+                        <input type="radio" name="tipo-scadenza" id="scad-opt-1" value="nessuna" checked onclick="aggiornaScadenzaUI()">
+                        <label for="scad-opt-1">1) 🚫 No date (paper, cleaning products, etc.)</label>
+                    </div>
+                    <div class="scadenza-row">
+                        <input type="radio" name="tipo-scadenza" id="scad-opt-2" value="giorni" onclick="aggiornaScadenzaUI()">
+                        <label for="scad-opt-2">2) ⏱️ Number of days:</label>
+                        <input type="number" id="valore-giorni" min="1" max="365" style="width: 80px;" disabled> <span style="font-size:0.85rem; color:var(--text-muted);">days</span>
+                    </div>
+                    <div class="scadenza-row">
+                        <input type="radio" name="tipo-scadenza" id="scad-opt-3" value="mesi" onclick="aggiornaScadenzaUI()">
+                        <label for="scad-opt-3">3) 🗓️ Number of months (pasta, tins):</label>
+                        <input type="number" id="valore-mesi" min="1" max="60" style="width: 80px;" disabled> <span style="font-size:0.85rem; color:var(--text-muted);">months</span>
+                    </div>
+                    <div class="scadenza-row">
+                        <input type="radio" name="tipo-scadenza" id="scad-opt-4" value="esatta" onclick="aggiornaScadenzaUI()">
+                        <label for="scad-opt-4">4) 📅 Exact date (DD/MM/YYYY):</label>
+                        <input type="date" id="valore-data-esatta" style="width: 155px;" disabled>
+                    </div>
+                </div>
+            </div>
+
+            <div id="box-info-tecniche" class="info-tech" style="display:none;">
+                <strong>ℹ️ Information from the online catalogue:</strong> <span id="testo-info-tecniche"></span>
+            </div>
+
+            <div class="field-group">
+                <div class="label-with-postit">
+                    <label>Notes</label>
+                    <a href="guide-notes.html" class="postit-link" target="_blank">
+                        <img src="../../IMG/biglietto_info.jpg" alt="Info" class="postit-icon"> Notes help
+                    </a>
+                </div>
+                <input type="text" id="prodotto-note" placeholder="E.g. Already opened, picnic supplies…">
+            </div>
+        </div>
+    </div>
+
+    <div class="actions">
+        <a href="../menu.html" class="btn btn-secondary">Cancel</a>
+        <button type="button" class="btn btn-primary" onclick="salvaProdotto()">➕ Add to inventory</button>
+    </div>
+</div>
+
+<datalist id="ubicazioni-carico"></datalist>
+<datalist id="categorie-carico"></datalist>
+<datalist id="sottocategorie-carico"></datalist>
+<script src="../../js/storico-it.js"></script>
+<script src="../../js/scadenze-it.js"></script>
+<script src="../../js/ricerca-prodotti-en.js"></script>
+<script src="../../js/categorie-en.js"></script>
+<script src="../../js/ubicazioni-en.js"></script>
+<script src="../../js/errori-en.js"></script>
+<script src="../../js/carico.js?v=scanner-fallback"></script>
+
+<script src="../../js/guide-carico.js"></script><aside data-trafiletto="eat" data-lekker-markets="NL BE" data-lekker-title="Dutch honeycomb" data-lekker-text="Curious to taste honey straight from the comb? Lekkerhoning offers a 150 g portion. When you put it away, note where you keep the tub." data-lekker-label="Free listing" data-lekker-link="View at Lekkerhoning" data-lekker-section="honey" data-funzione="carico" data-minnelea="Baking a tart or putting together a cheeseboard? Try Minnelea’s white fig jam from Cilento, Italy." data-disclosure="Free advertisement – Minnelea"></aside>
+<script defer src="../../js/trafiletti-catalogo.js?v=6"></script>
+<script defer src="../../js/trafiletti-negozi.js?v=8"></script>
+</body>
+</html>
+

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Agenda de casa | EatMeFirst</title>
+  <link rel="stylesheet" href="../../sito-bozza/assets/site.css">
+  <script defer src="../../js/agenda-texts.js?v=scadenze-2"></script>
+  <script defer src="../../js/agenda-it.js?v=scadenze-1"></script>
+<script defer src="../../js/contatore-riservato.js" data-area="app-eatmefirst"></script>  <link rel="stylesheet" href="../../css/related-app-previews.css">
+</head>
+<body>
+  <header class="site-header wrap"><a class="brand" href="../../sito-bozza/PT/index.html">EatMeFirst</a><nav class="actions" aria-label="Como funciona"><a href="../menu.html">Menu do aplicativo</a><a href="../../sito-bozza/PT/agenda.html">Como funciona</a></nav></header>
+  <main class="wrap section">
+    <h1>Agenda de casa</h1>
+    <p><a href="../guardaroba/utilita.html">Utilitários e cópia de todos os aplicativos</a></p>
+    <section aria-labelledby="other-apps-planner">
+      <h2 id="other-apps-planner">Outros aplicativos gratuitos</h2>
+      <span class="related-app-previews"><span><img src="../../sito-bozza/assets/controllare-scorte-dispensa-lista-spesa-png-responsive-320.webp" width="88" height="56" alt="" loading="lazy" decoding="async"><span>EatMeFirst</span></span><span><img src="../../sito-bozza/assets/guardaroba/cambio-stagione-armadio-letto-jpg-responsive-320.webp" width="88" height="56" alt="" loading="lazy" decoding="async"><span>Guarda-roupa</span></span></span>
+      <p><a class="button" href="../altre-app-agenda.html">Saiba mais</a></p>
+    </section>
+    <div class="actions">
+      <button type="button" id="example" aria-pressed="false">Experimente com a Eva</button>
+      <button type="button" id="personal" aria-pressed="true">Minha agenda</button>
+    </div>
+    <p id="mode"></p>
+    <div class="actions" id="sample-controls">
+      <button type="button" id="clear-example">Limpar a demonstração</button>
+      <button type="button" id="load-example">Recarregar exemplos</button>
+    </div>
+    <form id="event-form">
+      <h2 id="form-heading">Novo compromisso</h2>
+      <p><label>Título <input name="title" required maxlength="100"></label></p>
+      <p><label>Data <input name="day" type="date" required></label> <label>Horário <input name="time" type="time"></label></p>
+      <p><label>Anotação <input name="note" maxlength="250"></label></p>
+      <p><label>Categoria <select name="category">
+        <option value="">Compromisso de casa</option>
+        <option value="documents">Documentos</option>
+        <option value="vehicles">Carros, motos e barcos</option>
+        <option value="subscriptions">Bilhetes e assinaturas</option>
+      </select></label></p>
+      <p><label><input name="weekly" type="checkbox"> Repetir toda semana</label></p>
+      <div class="actions"><button type="submit" class="button">Salvar compromisso</button><button type="button" id="cancel-edit" hidden>Cancelar edição</button></div>
+    </form>
+    <p id="status" role="status"></p>
+    <h2>Hoje e próximos compromissos</h2>
+    <ul id="upcoming" class="advice-list"></ul>
+    <details><summary>Compromissos anteriores</summary><ul id="past" class="advice-list"></ul></details>
+    <section aria-labelledby="deadlines-heading">
+      <h2 id="deadlines-heading">Vencimentos e manutenção</h2>
+      <p>Escolha uma categoria para adicionar um vencimento. Os prazos passados ficam aqui até você atualizar ou excluir o registro.</p>
+      <details><summary>Documentos</summary><p>Anote quando renovar a identidade, a carteira de motorista, o passaporte ou o cartão de saúde.</p></details>
+      <details><summary>Carros, motos e barcos</summary><p>Anote inspeções, trocas de pneus e óleo e revisões do barco.</p></details>
+      <details><summary>Bilhetes e assinaturas</summary><p>Anote a validade de bilhetes e a renovação de passes de transporte, academia ou outros serviços.</p></details>
+      <ul id="deadlines" class="advice-list"></ul>
+    </section>
+    <noscript>Ative o JavaScript para usar a agenda.</noscript>
+  </main>
+</body>
+</html>
