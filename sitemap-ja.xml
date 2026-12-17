@@ -1018,37 +1018,136 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/scena-prima.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://eatmefirst.alticino.it/ar/scena-prima.html" />
   </url>
-  <url><loc>https://eatmefirst.alticino.it/ja/video/</loc><xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/video/"/><xhtml:link rel="alternate" hreflang="en" href="https://eatmefirst.alticino.it/en/video/"/><xhtml:link rel="alternate" hreflang="fr" href="https://eatmefirst.alticino.it/fr/video/"/><xhtml:link rel="alternate" hreflang="de" href="https://eatmefirst.alticino.it/de/video/"/><xhtml:link rel="alternate" hreflang="es" href="https://eatmefirst.alticino.it/es/video/"/><xhtml:link rel="alternate" hreflang="pt-BR" href="https://eatmefirst.alticino.it/pt/video/"/><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/video/"/><xhtml:link rel="alternate" hreflang="ar" href="https://eatmefirst.alticino.it/ar/video/"/></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/inventario.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/codice-a-barre.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/senza-codice.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/ubicazioni.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/controllo-inventario.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/scadenze.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/date-diverse.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/confezioni-aperte.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/promemoria.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/congelatore.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/lista-spesa.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/evitare-doppioni.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/formati.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/spesa-online.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/rientro-vacanze.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/dispensa-in-famiglia.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/menu-settimanale.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/ingredienti.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/consumi.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/eatmefirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/ortofirst.html</loc></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/frozen-rice.html</loc><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/frozen-rice.html"/><xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/frozen-rice.html"/></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/market-basket.html</loc><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/market-basket.html"/><xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/market-basket.html"/></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/balcony-basil.html</loc><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/balcony-basil.html"/><xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/balcony-basil.html"/></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/ski-gloves.html</loc><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/ski-gloves.html"/><xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/ski-gloves.html"/></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/oil-change.html</loc><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/oil-change.html"/><xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/oil-change.html"/></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/markets.html</loc><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/markets.html"/><xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/markets.html"/></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/video/facebook/</loc><xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/video/facebook/"/><xhtml:link rel="alternate" hreflang="es" href="https://eatmefirst.alticino.it/es/video/facebook/"/><xhtml:link rel="alternate" hreflang="pt-BR" href="https://eatmefirst.alticino.it/pt/video/facebook/"/><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/video/facebook/"/></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/video/shorts/</loc><xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/video/shorts/"/><xhtml:link rel="alternate" hreflang="en" href="https://eatmefirst.alticino.it/en/video/shorts/"/><xhtml:link rel="alternate" hreflang="fr" href="https://eatmefirst.alticino.it/fr/video/shorts/"/><xhtml:link rel="alternate" hreflang="de" href="https://eatmefirst.alticino.it/de/video/shorts/"/><xhtml:link rel="alternate" hreflang="es" href="https://eatmefirst.alticino.it/es/video/shorts/"/><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/video/shorts/"/><xhtml:link rel="alternate" hreflang="ar" href="https://eatmefirst.alticino.it/ar/video/shorts/"/></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/video/tiktok/</loc><xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/video/tiktok/"/><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/video/tiktok/"/></url>
-  <url><loc>https://eatmefirst.alticino.it/ja/video/linkedin/</loc></url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/video/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/video/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eatmefirst.alticino.it/en/video/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eatmefirst.alticino.it/fr/video/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://eatmefirst.alticino.it/de/video/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://eatmefirst.alticino.it/es/video/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://eatmefirst.alticino.it/pt/video/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/video/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://eatmefirst.alticino.it/ar/video/" />
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/inventario.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/codice-a-barre.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/senza-codice.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/ubicazioni.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/controllo-inventario.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/scadenze.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/date-diverse.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/confezioni-aperte.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/promemoria.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/congelatore.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/lista-spesa.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/evitare-doppioni.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/formati.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/spesa-online.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/rientro-vacanze.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/dispensa-in-famiglia.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/menu-settimanale.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/ingredienti.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/consumi.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/eatmefirst.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/ortofirst.html</loc>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/frozen-rice.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/frozen-rice.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/frozen-rice.html" />
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/market-basket.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/market-basket.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/market-basket.html" />
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/balcony-basil.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/balcony-basil.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/balcony-basil.html" />
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/ski-gloves.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/ski-gloves.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/ski-gloves.html" />
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/oil-change.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/oil-change.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/oil-change.html" />
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/markets.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/markets.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://eatmefirst.alticino.it/ko/markets.html" />
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/video/facebook/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/video/facebook/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://eatmefirst.alticino.it/es/video/facebook/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://eatmefirst.alticino.it/pt/video/facebook/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/video/facebook/" />
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/video/shorts/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/video/shorts/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eatmefirst.alticino.it/en/video/shorts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eatmefirst.alticino.it/fr/video/shorts/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://eatmefirst.alticino.it/de/video/shorts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://eatmefirst.alticino.it/es/video/shorts/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/video/shorts/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://eatmefirst.alticino.it/ar/video/shorts/" />
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/video/tiktok/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/video/tiktok/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/ja/video/tiktok/" />
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/ja/video/linkedin/</loc>
+  </url>
 </urlset>
