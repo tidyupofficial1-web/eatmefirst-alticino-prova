@@ -287,6 +287,50 @@
     </video:video>
   </url>
   <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-EkWtn8z16IU.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/EkWtn8z16IU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>International OrtoFirst: a network for gardening associations</video:title>
+      <video:description>Meet International OrtoFirst, a network for gardening associations to share ideas and connect across countries.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/EkWtn8z16IU</video:player_loc>
+      <video:duration>61</video:duration>
+      <video:publication_date>2026-12-20T17:46:30+01:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-fMKBvBhOSrY.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/fMKBvBhOSrY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Goldilocks and the Three Bowls · EatMeFirst</video:title>
+      <video:description>Goldilocks finds three bowls of porridge. EatMeFirst helps you keep track of the food in your pantry.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/fMKBvBhOSrY</video:player_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-12-18T22:37:31+01:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-Y25F6WJdbh4.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Y25F6WJdbh4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Snow White and the Mystery of the Apples 🍎 | EatMeFirst</video:title>
+      <video:description>Snow White has seven dwarfs. But who keeps track of the apples? 🍎 Try the free EatMeFirst pantry game in your browser. No download or sign-up.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Y25F6WJdbh4</video:player_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-24T10:37:59-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-6pgpZAA5Vnw.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/6pgpZAA5Vnw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Has America discovered EatMeFirst yet? ⛵</video:title>
+      <video:description>Columbus crossed the Atlantic. Has America discovered EatMeFirst yet? Organize your pantry, expiration dates and shopping list in your browser.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/6pgpZAA5Vnw</video:player_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-22T10:31:58-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://eatmefirst.alticino.it/en/video/v-gSnDXKuosVw.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/gSnDXKuosVw/hqdefault.jpg</video:thumbnail_loc>
@@ -339,28 +383,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/-tw8raMN2cY</video:player_loc>
       <video:duration>48</video:duration>
       <video:publication_date>2026-12-14T10:00:32-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-Y25F6WJdbh4.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Y25F6WJdbh4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Snow White and the Mystery of the Apples 🍎 | EatMeFirst</video:title>
-      <video:description>Snow White has seven dwarfs. But who keeps track of the apples? 🍎 Try the free EatMeFirst pantry game in your browser. No download or sign-up.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Y25F6WJdbh4</video:player_loc>
-      <video:duration>15</video:duration>
-      <video:publication_date>2026-11-24T10:37:59-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-6pgpZAA5Vnw.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/6pgpZAA5Vnw/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Has America discovered EatMeFirst yet? ⛵</video:title>
-      <video:description>Columbus crossed the Atlantic. Has America discovered EatMeFirst yet? Organize your pantry, expiration dates and shopping list in your browser.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/6pgpZAA5Vnw</video:player_loc>
-      <video:duration>15</video:duration>
-      <video:publication_date>2026-11-22T10:31:58-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
