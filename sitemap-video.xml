@@ -56,6 +56,28 @@
     </video:video>
   </url>
   <url>
+    <loc>https://eatmefirst.alticino.it/video/v-d-uSg291o1A.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/d-uSg291o1A/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Il latte può aspettare · Puntata 5 | Come è nato EatMeFirst</video:title>
+      <video:description>Prima di partire per le ferie, Eva e Max provano a usare quello che è rimasto in casa. Quando il latte finisce, EatMeFirst lo aggiunge alla lista della spesa. Ma la prossima colazione sarà al mare.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/d-uSg291o1A</video:player_loc>
+      <video:duration>97</video:duration>
+      <video:publication_date>2026-12-17T10:00:01-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/video/v-RdiLlB4kd4k.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RdiLlB4kd4k/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Il primo bip · Puntata 6 | Come è nato EatMeFirst</video:title>
+      <video:description>Una riunione tra amici, un foglio con tutti i posti in cui finisce la spesa e una scansione che ci fa sorridere. Poi Eva pensa alle mele senza codice.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/RdiLlB4kd4k</video:player_loc>
+      <video:duration>101</video:duration>
+      <video:publication_date>2026-12-21T10:00:28-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://eatmefirst.alticino.it/video/v-CEzKXuY82ck.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/CEzKXuY82ck/hqdefault.jpg</video:thumbnail_loc>
@@ -287,50 +309,6 @@
     </video:video>
   </url>
   <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-EkWtn8z16IU.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/EkWtn8z16IU/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>International OrtoFirst: a network for gardening associations</video:title>
-      <video:description>Meet International OrtoFirst, a network for gardening associations to share ideas and connect across countries.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/EkWtn8z16IU</video:player_loc>
-      <video:duration>61</video:duration>
-      <video:publication_date>2026-12-20T17:46:30+01:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-fMKBvBhOSrY.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/fMKBvBhOSrY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Goldilocks and the Three Bowls · EatMeFirst</video:title>
-      <video:description>Goldilocks finds three bowls of porridge. EatMeFirst helps you keep track of the food in your pantry.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/fMKBvBhOSrY</video:player_loc>
-      <video:duration>14</video:duration>
-      <video:publication_date>2026-12-18T22:37:31+01:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-Y25F6WJdbh4.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Y25F6WJdbh4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Snow White and the Mystery of the Apples 🍎 | EatMeFirst</video:title>
-      <video:description>Snow White has seven dwarfs. But who keeps track of the apples? 🍎 Try the free EatMeFirst pantry game in your browser. No download or sign-up.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Y25F6WJdbh4</video:player_loc>
-      <video:duration>15</video:duration>
-      <video:publication_date>2026-11-24T10:37:59-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/en/video/v-6pgpZAA5Vnw.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/6pgpZAA5Vnw/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Has America discovered EatMeFirst yet? ⛵</video:title>
-      <video:description>Columbus crossed the Atlantic. Has America discovered EatMeFirst yet? Organize your pantry, expiration dates and shopping list in your browser.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/6pgpZAA5Vnw</video:player_loc>
-      <video:duration>15</video:duration>
-      <video:publication_date>2026-11-22T10:31:58-08:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://eatmefirst.alticino.it/en/video/v-gSnDXKuosVw.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/gSnDXKuosVw/hqdefault.jpg</video:thumbnail_loc>
@@ -383,6 +361,61 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/-tw8raMN2cY</video:player_loc>
       <video:duration>48</video:duration>
       <video:publication_date>2026-12-14T10:00:32-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-PxZXvUeaqhY.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PxZXvUeaqhY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The first beep · Episode 6 | How EatMeFirst began</video:title>
+      <video:description>A conversation with friends and a list of where we put our groceries lead to the first successful barcode scan. Then Eva thinks about loose apples.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/PxZXvUeaqhY</video:player_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-12-21T10:00:35-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-EkWtn8z16IU.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/EkWtn8z16IU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>International OrtoFirst: a network for gardening associations</video:title>
+      <video:description>Meet International OrtoFirst, a network for gardening associations to share ideas and connect across countries.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/EkWtn8z16IU</video:player_loc>
+      <video:duration>61</video:duration>
+      <video:publication_date>2026-12-20T17:46:30+01:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-fMKBvBhOSrY.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/fMKBvBhOSrY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Goldilocks and the Three Bowls · EatMeFirst</video:title>
+      <video:description>Goldilocks finds three bowls of porridge. EatMeFirst helps you keep track of the food in your pantry.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/fMKBvBhOSrY</video:player_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-12-18T22:37:31+01:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-Y25F6WJdbh4.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Y25F6WJdbh4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Snow White and the Mystery of the Apples 🍎 | EatMeFirst</video:title>
+      <video:description>Snow White has seven dwarfs. But who keeps track of the apples? 🍎 Try the free EatMeFirst pantry game in your browser. No download or sign-up.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Y25F6WJdbh4</video:player_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-24T10:37:59-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/en/video/v-6pgpZAA5Vnw.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/6pgpZAA5Vnw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Has America discovered EatMeFirst yet? ⛵</video:title>
+      <video:description>Columbus crossed the Atlantic. Has America discovered EatMeFirst yet? Organize your pantry, expiration dates and shopping list in your browser.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/6pgpZAA5Vnw</video:player_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-22T10:31:58-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -548,6 +581,17 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/PPRNSlU1oUM</video:player_loc>
       <video:duration>52</video:duration>
       <video:publication_date>2026-12-14T10:00:04-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/fr/video/v-pOvWBr_XB9w.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/pOvWBr_XB9w/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Le premier bip · Épisode 6 | La naissance d’EatMeFirst</video:title>
+      <video:description>Une discussion entre amis et une liste des endroits où ranger les courses mènent au premier scan réussi. Puis Eva pense aux pommes en vrac.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/pOvWBr_XB9w</video:player_loc>
+      <video:duration>64</video:duration>
+      <video:publication_date>2026-12-21T10:00:03-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -749,6 +793,17 @@
     </video:video>
   </url>
   <url>
+    <loc>https://eatmefirst.alticino.it/de/video/v-mEXIxbQyXPI.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mEXIxbQyXPI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Der erste Piepton · Folge 6 | Wie EatMeFirst entstand</video:title>
+      <video:description>Ein Gespräch mit Freunden und eine Einkaufsliste führen zum ersten erfolgreichen Barcode-Scan. Dann denkt Eva an lose Äpfel.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/mEXIxbQyXPI</video:player_loc>
+      <video:duration>71</video:duration>
+      <video:publication_date>2026-12-21T10:00:06-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://eatmefirst.alticino.it/de/video/v-DeX173y85QU.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/DeX173y85QU/hqdefault.jpg</video:thumbnail_loc>
@@ -947,6 +1002,17 @@
     </video:video>
   </url>
   <url>
+    <loc>https://eatmefirst.alticino.it/es/video/v-jSJTes3igdU.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/jSJTes3igdU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>El primer pitido · Episodio 6 | Cómo nació EatMeFirst</video:title>
+      <video:description>Una charla entre amigos sobre dónde guardar la compra desemboca en el primer escaneo que funciona. Entonces Eva piensa en las manzanas a granel.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/jSJTes3igdU</video:player_loc>
+      <video:duration>63</video:duration>
+      <video:publication_date>2026-12-21T10:00:14-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://eatmefirst.alticino.it/es/video/v-2RJr_UOHTVE.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/2RJr_UOHTVE/hqdefault.jpg</video:thumbnail_loc>
@@ -1142,6 +1208,17 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/eX1xHW5-zdY</video:player_loc>
       <video:duration>58</video:duration>
       <video:publication_date>2026-12-14T10:00:23-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://eatmefirst.alticino.it/pt/video/v-xepBw8TQjMs.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/xepBw8TQjMs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>O primeiro bipe · Episódio 6 | Como nasceu o EatMeFirst</video:title>
+      <video:description>Uma conversa entre amigos sobre onde guardar as compras leva à primeira leitura de código de barras que dá certo. Aí Eva pensa nas maçãs vendidas soltas.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/xepBw8TQjMs</video:player_loc>
+      <video:duration>76</video:duration>
+      <video:publication_date>2026-12-21T10:00:36-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
