@@ -1,8 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/ES/carga/carga-productos.html</loc>
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/ES/carga/carga.html</loc>
   </url>
@@ -575,17 +573,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/JA/consigli/organizzare-congelatore.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/AR/organize-freezer.html" />
   </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/ES/consigli/organizzare-scadenze-dispensa.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/IT/consigli/organizzare-scadenze-dispensa.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/EN/consigli/organizzare-scadenze-dispensa.html" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/DE/consigli/organizzare-scadenze-dispensa.html" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/FR/consigli/organizzare-scadenze-dispensa.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/ES/consigli/organizzare-scadenze-dispensa.html" />
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/PT/consigli/organizzare-scadenze-dispensa.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/JA/consigli/organizzare-scadenze-dispensa.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/AR/consigli/organizzare-scadenze-dispensa.html" />
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/ES/consigli/registrar-productos-sin-codigo-de-barras.html</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/IT/consigli/inventario-prodotti-senza-codice.html" />

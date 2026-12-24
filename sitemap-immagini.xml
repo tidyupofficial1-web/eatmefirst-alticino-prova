@@ -111,12 +111,7 @@
       <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/guardaroba/cambio-stagione-armadio-letto-jpg-responsive-320.webp</image:loc>
     </image:image>
   </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/EN/questionnaire/index.html</loc>
-    <image:image>
-      <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/IMG/avatar_leo-png-responsive-321.webp</image:loc>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/EN/shopping/index.html</loc>
     <image:image>
@@ -141,12 +136,7 @@
       <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/IMG/avatar_eva-png-responsive-320.webp</image:loc>
     </image:image>
   </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/ES/carga/carga-productos.html</loc>
-    <image:image>
-      <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/IMG/avatar_max-png-responsive-338.webp</image:loc>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/ES/carga/carga.html</loc>
     <image:image>
@@ -504,12 +494,7 @@
       <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/AR/images/jordanian-eatmefirst-team-webp-responsive-1400.webp</image:loc>
     </image:image>
   </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/AR/consigli/organizzare-scadenze-dispensa.html</loc>
-    <image:image>
-      <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/max.png</image:loc>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/AR/consigli/scegliere-pasto-inventario.html</loc>
     <image:image>
@@ -1083,12 +1068,7 @@
       <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/congelatore-ordinato-porzioni-etichettate.webp</image:loc>
     </image:image>
   </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/DE/consigli/organizzare-scadenze-dispensa.html</loc>
-    <image:image>
-      <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/max.png</image:loc>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/DE/consigli/produkte-ohne-barcode-erfassen.html</loc>
     <image:image>
@@ -1581,12 +1561,7 @@
       <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/congelatore-ordinato-porzioni-etichettate.webp</image:loc>
     </image:image>
   </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/EN/consigli/organizzare-scadenze-dispensa.html</loc>
-    <image:image>
-      <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/max.png</image:loc>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/EN/consigli/scegliere-pasto-inventario.html</loc>
     <image:image>
@@ -2121,12 +2096,7 @@
       <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/congelatore-ordinato-porzioni-etichettate.webp</image:loc>
     </image:image>
   </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/ES/consigli/organizzare-scadenze-dispensa.html</loc>
-    <image:image>
-      <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/max.png</image:loc>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/ES/consigli/registrar-productos-sin-codigo-de-barras.html</loc>
     <image:image>
@@ -2643,12 +2613,7 @@
       <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/congelatore-ordinato-porzioni-etichettate.webp</image:loc>
     </image:image>
   </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/FR/consigli/organizzare-scadenze-dispensa.html</loc>
-    <image:image>
-      <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/max.png</image:loc>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/FR/consigli/ranger-sachets-graines-ouverts.html</loc>
     <image:image>
@@ -3681,12 +3646,7 @@
       <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/congelatore-ordinato-porzioni-etichettate.webp</image:loc>
     </image:image>
   </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/JA/consigli/organizzare-scadenze-dispensa.html</loc>
-    <image:image>
-      <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/max.png</image:loc>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/JA/consigli/saigo-no-issoku-hoju.html</loc>
     <image:image>
@@ -4164,12 +4124,7 @@
       <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/congelatore-ordinato-porzioni-etichettate.webp</image:loc>
     </image:image>
   </url>
-  <url>
-    <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/PT/consigli/organizzare-scadenze-dispensa.html</loc>
-    <image:image>
-      <image:loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/assets/max.png</image:loc>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/PT/consigli/registrar-embalagens-abertas.html</loc>
     <image:image>
