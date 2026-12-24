@@ -578,7 +578,7 @@
   </url>
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/FR/consigli/suivre-dates-peremption-placard.html</loc>
-  </url>
+  <xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/IT/consigli/organizzare-scadenze-dispensa.html" /><xhtml:link rel="alternate" hreflang="en" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/EN/consigli/track-pantry-expiry-dates.html" /><xhtml:link rel="alternate" hreflang="fr" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/FR/consigli/suivre-dates-peremption-placard.html" /><xhtml:link rel="alternate" hreflang="de" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/DE/consigli/haltbarkeitsdaten-im-vorrat-im-blick.html" /><xhtml:link rel="alternate" hreflang="es" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/ES/consigli/controlar-fechas-caducidad-despensa.html" /><xhtml:link rel="alternate" hreflang="pt-BR" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/PT/consigli/controlar-validade-na-despensa.html" /><xhtml:link rel="alternate" hreflang="ja" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/JA/consigli/shokuhin-kigen-kanri.html" /><xhtml:link rel="alternate" hreflang="ar" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/AR/consigli/tawarikh-salahiyat-almouna.html" /></url>
   <url>
     <loc>https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/FR/consigli/telefono-guasto-recuperare-dispensa.html</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://eatmefirst.alticino.it/eatmefirst-site/sito-bozza/IT/consigli/telefono-guasto-recuperare-dispensa.html" />
