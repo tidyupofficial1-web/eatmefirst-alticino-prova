@@ -1,0 +1,4 @@
+#video-international{margin:2rem auto;padding:1rem;max-width:760px}
+#video-international video{display:block;width:100%;max-width:560px;height:auto;margin:1rem auto;background:#111;border-radius:12px}
+#video-international select{font:inherit;max-width:100%;padding:.4rem}
+#video-international video::cue{color:white;background:rgba(0,0,0,.8)}
